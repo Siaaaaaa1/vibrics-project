@@ -14,13 +14,15 @@ Vibrics freezes a rubric for each request before scoring any candidate. It check
 
 ### One request, two generators
 
-[![At 9.4 seconds the initial shot is under the bridge on the left. Vibrics-Refine reveals the market on the right.](docs/assets/market-comparison.webp)](https://siaaaaaa1.github.io/vibrics-project/#compare)
+[![At 9.4 seconds the initial shot is under the bridge on the left. Vibrics-Refine reveals the market on the right.](docs/assets/market-comparison.webp)](https://siaaaaaa1.github.io/vibrics-project/#market-reveal)
 
 **“Rise at the end to reveal the whole market.”** At 9.4 s, the [initial LTX 2.5 clip](docs/media/market/initial.mp4) is still under the bridge. The [refined clip](docs/media/market/refined.mp4) has already cleared it and risen above the boats. The [additional HappyWan run](https://siaaaaaa1.github.io/vibrics-project/#happywan) recovers the rise but goes over the bridge. Run `python -m examples.market` to check the five clips and inspect all 18 automated judgments offline.
 
-### Watch all eight comparisons
+### [Watch all eight comparisons](https://siaaaaaa1.github.io/vibrics-project/#compare)
 
-[Play the gallery](https://siaaaaaa1.github.io/vibrics-project/#compare) · [Solo dance](https://siaaaaaa1.github.io/vibrics-project/#solo-dance) · [Wildflowers](https://siaaaaaa1.github.io/vibrics-project/#wildflowers) · [Into orbit](https://siaaaaaa1.github.io/vibrics-project/#into-orbit) · [Ash Walker](https://siaaaaaa1.github.io/vibrics-project/#ash-walker) · [Waterfall](https://siaaaaaa1.github.io/vibrics-project/#waterfall)
+**HappyWan** · [Solo dance](https://siaaaaaa1.github.io/vibrics-project/#solo-dance) · [Wildflowers](https://siaaaaaa1.github.io/vibrics-project/#wildflowers) · [Into orbit](https://siaaaaaa1.github.io/vibrics-project/#into-orbit) · [Ash Walker](https://siaaaaaa1.github.io/vibrics-project/#ash-walker) · [Waterfall](https://siaaaaaa1.github.io/vibrics-project/#waterfall) · [Market flight](https://siaaaaaa1.github.io/vibrics-project/#happywan)
+
+**LTX 2.5** · [Market reveal](https://siaaaaaa1.github.io/vibrics-project/#market-reveal) · [Finish line](https://siaaaaaa1.github.io/vibrics-project/#figure-11)
 
 **Play all** runs through eight synchronized pairs in 100 seconds. Choose **Free-form** on the left for either LTX 2.5 example. Open **Request and diagnosis** for the original clips, plans and automated checks where available. Run `python -m examples.gallery` to verify the 18 original clips offline.
 
@@ -48,6 +50,20 @@ See `runs/sprint/order/scores.csv` and `runs/sprint/refinement/production_plan.j
 | [Table 2](docs/data/alignment.csv) · Ordering accuracy on 120 requests | **74.68%** Holistic · 73.99% Utility | 66.43% VideoArgus |
 | [Table 4](docs/data/refinement.csv) · First-place share in 120 five-way sets | **54.38%** Vibrics-Refine | 17.08% VISTA |
 
-Vibrics-Bench crosses 240 requests with five prompt sources and five generators for 6,000 videos. [Explore the 25 pipelines](docs/data/pipelines.csv). This release covers seven requests and includes evaluation code and reported tables. The six [HappyWan comparisons](docs/USAGE.md#happywan-demo) are separate from the paper results. Full benchmark media, raw expert annotations and generation backends are separate inputs.
+## Vibrics-Bench
+
+[Browse the benchmark](https://siaaaaaa1.github.io/vibrics-project/#benchmark) · [16 sample requests](docs/data/requests.csv) · [Table 9](docs/data/composition.csv) · [All 25 pipelines](docs/data/pipelines.csv)
+
+The **240 requests** span 15 production scenarios and eight input types. Of these, 92 use text alone and 148 include references. For example, one request asks for a continuous flight through flowers. Another asks an editor to recut aerial footage using only shots from the original clip.
+
+| Task | Requests | Example |
+| --- | ---: | --- |
+| Direct generation | 182 | Draw a triangle and a circle with their area formulas. |
+| Editing or compositing | 38 | Combine a snowy aerial shot with a supplied drumbeat and poetry captions. |
+| Effect enhancement | 20 | Introduce a traditional Chinese visual style partway through a camera move over Beijing. |
+
+For each request, Direct, Structured Skill, SCMAPR, VPO and APE each supply one prompt to all five generators. The resulting **25 videos share one frozen rubric**. Hold a generator fixed to compare rewrites, or hold a prompt fixed to compare generators. Two experts independently rated videos for 120 requests with pipeline identities hidden.
+
+This repository includes paper tables, sample requests and **18 clips for seven requests**. The six [HappyWan comparisons](docs/USAGE.md#happywan-demo) were generated after submission and are separate from the 6,000 benchmark videos. The full media collection, raw expert annotations and generator backends are outside this release.
 
 [Usage](docs/USAGE.md) · [Citation](CITATION.cff) · [Software license](LICENSE) · [Dataset terms](DATASET_LICENSE.md) · [Third-party notices](NOTICE)

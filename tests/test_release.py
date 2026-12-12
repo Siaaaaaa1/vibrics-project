@@ -1,4 +1,4 @@
-"""Release regression checks; all fixtures are synthetic and credential-free."""
+"""Credential-free release checks using synthetic fixtures and published tables."""
 import csv
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -48,6 +48,23 @@ class ReleaseTests(unittest.TestCase):
     def test_alignment_prediction_ties_are_incorrect(self):
         self.assertEqual(per_request([(1, 1), (1, 2)])['ordering_accuracy'], 0.0)
         self.assertIsNone(per_request([(1, 1), (2, 1)])['ordering_accuracy'])
+
+    def test_benchmark_categories_and_examples(self):
+        with (ROOT / 'data/composition.csv').open(newline='', encoding='utf-8') as stream:
+            composition = list(csv.DictReader(stream))
+        with (ROOT / 'data/requests.csv').open(newline='', encoding='utf-8') as stream:
+            examples = {r['id']: r for r in csv.DictReader(stream)}
+        self.assertEqual(len(examples), 16)
+        self.assertEqual(set(examples), {r['example_id'] for r in composition if r['example_id']})
+        for dimension, size in [('input_type', 8), ('scenario', 15), ('action', 3), ('attached_media', 7)]:
+            rows = [row for row in composition if row['dimension'] == dimension]
+            self.assertEqual(len({r['category'] for r in rows}), size)
+            total = 172 if dimension == 'attached_media' else 240
+            self.assertEqual(sum(int(row['count']) for row in rows), total)
+            for row in rows:
+                self.assertEqual(row['share_pct'], f"{int(row['count']) * 100 / total:.2f}")
+                if dimension != 'attached_media':
+                    self.assertEqual(examples[row['example_id']][dimension], row['category'])
 
     def test_aggregate_matrix_and_site_data(self):
         with (ROOT / 'data/pipelines.csv').open(newline='', encoding='utf-8') as stream:

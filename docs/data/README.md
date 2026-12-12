@@ -1,6 +1,6 @@
 # Reported results
 
-Each CSV transcribes [Vibrics, arXiv:2612.12662v1](https://arxiv.org/abs/2612.12662v1) at its displayed precision. Blank fields are unavailable or inapplicable.
+The result tables below transcribe [Vibrics, arXiv:2612.12662v1](https://arxiv.org/abs/2612.12662v1) at its displayed precision. Blank fields are unavailable or inapplicable.
 
 | File | Source | Units |
 | --- | --- | --- |
@@ -12,6 +12,12 @@ Each CSV transcribes [Vibrics, arXiv:2612.12662v1](https://arxiv.org/abs/2612.12
 The 120 expert-rated requests are a subset of the full 240. Expert ratings are available only for the subset. The paper abbreviates Structured Skill as Skill.
 
 Run `python -m tools.build_site_data` after editing a CSV to refresh the offline page. Run `python -m tools.build_download` after changing code or assets.
+
+## Benchmark composition and requests
+
+[composition.csv](composition.csv) records all 33 shares from Table 9. Counts come from the request inventory. Each of the three request dimensions (input type, scenario and action) totals 240. The attached media rows count 172 reference items across 148 requests. These include repeated uses of a file. The input type describes the whole request and is distinct from the type of an individual attachment.
+
+[requests.csv](requests.csv) provides 16 English requests from the bilingual edition. The website uses their corresponding Chinese texts in the Chinese view. Join each request category's `example_id` to `id` to inspect one example. An example can represent several categories. Titles are display labels. Referenced files are outside the sample CSV.
 
 ## Additional case files in the full repository
 

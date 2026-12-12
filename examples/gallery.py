@@ -67,7 +67,8 @@ def collect():
         cover = Path(files[-1]).with_name('cover.jpg')
         if not (DOCS / cover).is_file():
             cover = Path(files[-1]).with_suffix('.jpg')
-        item.update(request=case['request'], origin='Direct × HappyWan' if extra else 'APE × LTX 2.5',
+        item.update(taskId=case['task_id'], request=case['request'],
+                    origin='Direct × HappyWan' if extra else 'APE × LTX 2.5',
                     files=files, cover=cover.as_posix(), source='data/sprint.csv' if sprint else 'data/' + path.name)
         if extra:
             add_run(item, case)

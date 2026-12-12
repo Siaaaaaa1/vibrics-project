@@ -13,11 +13,13 @@ tags:
 
 ## Dataset availability
 
-The [paper](https://arxiv.org/abs/2612.12662) describes the benchmark. This repository includes the Figure 11 example, a floating market example and the reported tables. The six supplementary [HappyWan comparisons](https://siaaaaaa1.github.io/vibrics-project/#solo-dance) are separate from the reported benchmark results. The complete dataset is outside this software release.
+[Browse Vibrics-Bench](https://siaaaaaa1.github.io/vibrics-project/#benchmark) · [Paper](https://arxiv.org/abs/2612.12662) · [Request examples](https://siaaaaaa1.github.io/vibrics-project/data/requests.csv) · [Composition](https://siaaaaaa1.github.io/vibrics-project/data/composition.csv)
+
+The project page pairs 16 sample requests with the distribution reported in Table 9. The gallery includes videos for seven requests. Its six [HappyWan comparisons](https://siaaaaaa1.github.io/vibrics-project/#compare) were generated after submission. The full collection of 6,000 videos and expert annotations is outside this software release.
 
 ## Dataset description
 
-Vibrics-Bench evaluates complete video generation pipelines against request-specific rubrics frozen before candidate scoring. The paper reports 240 open-ended requests spanning eight input types, crossed with five prompt sources and five generators (25 pipelines per request, 6,000 videos). Two experts independently assess videos on 120 requests. The benchmark supports requirement-level evaluation, cross-stage diagnosis, and analysis of rewriting and video generation.
+Vibrics-Bench evaluates complete video generation pipelines against request-specific rubrics frozen before candidate scoring. The paper reports 240 open-ended requests spanning eight input types, crossed with five prompt sources and five generators (25 pipelines per request, 6,000 videos). The requests span 15 scenarios. Of the 240 requests, 92 use text alone and 148 refer to 172 items. Two experts independently assess videos on 120 requests. The benchmark supports requirement-level evaluation, cross-stage diagnosis, and analysis of rewriting and video generation.
 
 - **Prompt sources:** Direct, Structured Skill, SCMAPR, VPO and APE.
 - **Video generators:** Wan 2.7, HappyHorse, LTX 2.5, MiniMax-H3 and Seedance.

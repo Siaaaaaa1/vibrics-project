@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vibrics · 视频生成流水线的评估、诊断与改进</title>
+  <title>Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines</title>
   <meta name="description" content="了解 Vibrics 如何定位视频生成中的问题，观看八组同步视频对比，探索 Vibrics-Bench 的 25 条流水线。">
   <meta name="theme-color" content="#101112">
   <meta name="citation_title" content="Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines">
@@ -65,7 +65,7 @@
   <section class="opening" aria-labelledby="title">
     <div class="wrap">
       <div class="intro">
-        <h1 id="title"><strong>Vibrics</strong><span>视频生成流水线的评估、诊断与改进</span></h1>
+        <h1 id="title" lang="en"><strong>Vibrics</strong><span class="visually-hidden">: </span><span>Evaluating, Diagnosing, and Refining Video Generation Pipelines</span></h1>
         <div class="authors">
           <span>Haowen Gao<sup>1,2</sup></span> <span>Haoran Chen<sup>3</sup></span> <span>Yuexiang Xie<sup>3</sup></span> <span>Can Wang<sup>3</sup></span> <span>Shasha Guo<sup>1</sup></span>
           <span>Liang Pang<sup>1,*</sup></span><br>
@@ -93,7 +93,7 @@
           </a></li>
           <li><a href="#benchmark">
             <h2><span>03</span> Vibrics-Bench <svg><use href="#jump"/></svg></h2>
-            <p>240 个请求，5 种提示词来源，5 个生成器。</p>
+            <p>240 条制作请求，8 种输入类型，15 个应用场景。</p>
             <div><strong>6,000</strong> 条视频，25 条流水线</div>
           </a></li>
         </ol>
@@ -151,17 +151,17 @@
     <div class="wrap">
       <div class="kicker">02 / Vibrics-Refine</div>
       <h2 id="refine-title">诊断如何改变镜头？</h2>
-      <p class="lead">当成片漏掉关键时刻，Vibrics-Refine 会调整分镜和时长。下面可以对照观看镜头穿桥后的拉升、运动员冲线，以及舞者最后的定格。</p>
+      <p class="lead">当成片漏掉关键时刻，Vibrics-Refine 会调整分镜和时长。对比舞者最后的定格、镜头升至水上市场上空的过程，以及运动员冲线的瞬间。</p>
       <div class="cinema" id="compare">
         <div class="gallery-head">
           <h3>视频对比 <span id="case-count"></span></h3>
           <div class="gallery-end"><a class="language" data-language href="index.html" lang="en" hreflang="en">English</a><button type="button" id="playlist" aria-pressed="false"><svg><use href="#play"/></svg><span>连续播放</span><small></small></button></div>
         </div>
-        <div class="gallery-groups" aria-hidden="true"><span>LTX 2.5</span><span>HappyWan · 补充实验</span></div>
+        <div class="gallery-groups" aria-hidden="true"><span>HappyWan</span><span>LTX 2.5</span></div>
         <div class="case-picker" role="group" aria-label="视频对比"></div>
         <div id="comparison">
           <div class="request-line">
-            <h3 id="case-goal">“最后拉升，看到市场全景。”</h3>
+            <h3 id="case-goal">舞者舒展定格，灯光随之收拢。</h3>
             <button type="button" id="repeat" aria-pressed="false" title="循环播放关键片段"><svg><use href="#reset"/></svg><span>循环片段</span></button>
           </div>
           <div class="plan" id="figure-10">
@@ -172,14 +172,14 @@
             <div class="screen" id="screen">
               <div class="films">
                 <div class="film">
-                  <video muted playsinline preload="none" poster="media/market/initial.jpg" id="before" aria-label="水上市场初始视频" aria-describedby="case-description"></video>
+                  <video muted playsinline preload="none" poster="media/stage/direct.jpg" id="before" aria-label="直接生成的现代舞视频" aria-describedby="case-description"></video>
                   <div class="film-top">
-                    <label class="baseline"><select aria-label="选择对照视频" id="baseline"><option value="initial">初始版</option><option value="free-form">自由改写</option></select><svg><use href="#down"/></svg></label>
+                    <label class="baseline fixed"><select disabled aria-label="选择对照视频" id="baseline"><option value="initial">直接生成</option><option value="free-form">自由改写</option></select><svg><use href="#down"/></svg></label>
                     <span class="score" hidden>综合效用 <b id="left-score">64.69</b></span>
                   </div>
                 </div>
                 <div class="film">
-                  <video muted playsinline preload="none" poster="media/market/refined.jpg" id="after" aria-label="Vibrics-Refine 改进的水上市场视频" aria-describedby="case-description"></video>
+                  <video muted playsinline preload="none" poster="media/stage/refined.jpg" id="after" aria-label="Vibrics-Refine 改进的现代舞视频" aria-describedby="case-description"></video>
                   <div class="film-top">
                     <span class="refined"><img width="17" height="15" src="assets/favicon.svg" alt="">Vibrics-Refine</span>
                     <span class="score" hidden>综合效用 <b id="right-score">77.63</b></span>
@@ -189,18 +189,18 @@
               <div class="transport">
                 <button id="play-button" aria-label="同步播放两段视频" title="同步播放两段视频"><svg><use href="#play"/></svg></button>
                 <button id="restart" aria-label="从头重新播放" title="重新播放"><svg><use href="#reset"/></svg></button>
-                <output id="time" for="seek">9.4</output>
-                <div class="track"><input id="seek" aria-label="同步调整两段视频的播放时间（秒）" type="range" min="0" max="10" value="9.4" step="0.05"></div>
-                <span class="end">10.0 秒</span>
+                <output id="time" for="seek">13.1</output>
+                <div class="track"><input id="seek" aria-label="同步调整两段视频的播放时间（秒）" type="range" min="0" max="15" value="13.1" step="0.05"></div>
+                <span class="end">15.0 秒</span>
                 <button id="audio" aria-label="播放改进版声音" title="播放改进版声音"><svg><use href="#mute"/></svg><span>声音</span></button>
                 <button id="fullscreen" aria-label="切换全屏" title="切换全屏"><svg><use href="#expand"/></svg></button>
               </div>
-              <div id="media-error" role="status" hidden>播放失败，请用 MP4 播放器分别打开两段视频。 <a id="fallback-left" href="media/market/initial.mp4">对照视频</a> · <a id="fallback-right" href="media/market/refined.mp4">Vibrics-Refine</a></div>
-              <noscript><a href="media/market/initial.mp4">初始版</a> · <a href="media/market/free-form.mp4">自由改写</a> · <a href="media/market/refined.mp4">Vibrics-Refine</a></noscript>
+              <div id="media-error" role="status" hidden>播放失败，请用 MP4 播放器分别打开两段视频。 <a id="fallback-left" href="media/stage/direct.mp4">对照视频</a> · <a id="fallback-right" href="media/stage/refined.mp4">Vibrics-Refine</a></div>
+              <noscript><a href="media/stage/direct.mp4">直接生成</a> · <a href="media/stage/refined.mp4">Vibrics-Refine</a></noscript>
             </div>
             <figcaption aria-live="polite">
-              <div class="caption-label" id="case-origin">APE × LTX 2.5</div>
-              <p id="case-description">第 9.4 秒，初始镜头还在桥洞下，改进后的镜头已穿过拱桥，升至两岸上方。</p>
+              <div class="caption-label" id="case-origin">直接生成 × HappyWan</div>
+              <p id="case-description">第 13.1 秒，直接生成版中的舞者还在转身。改进版的舞者已舒展定格，周围的光区收拢成圆。</p>
             </figcaption>
           </figure>
           <details id="case-evidence">
@@ -224,12 +224,12 @@
               </details>
             </div>
             <div class="case-links">
-              <a id="case-source" href="data/market.json" target="_blank" rel="noopener"><span>案例数据</span> <svg><use href="#arrow"/></svg></a>
+              <a id="case-source" href="data/stage.json" target="_blank" rel="noopener"><span>案例数据</span> <svg><use href="#arrow"/></svg></a>
               <a id="case-rubric" target="_blank" rel="noopener" hidden>固定评分标准 <svg><use href="#arrow"/></svg></a>
               <div id="case-files"></div>
             </div>
           </details>
-          <p class="scope">两组 LTX 2.5 视频来自论文的改进实验。六组 HappyWan 视频是投稿后补充的演示，每组使用相同的生成设置独立采样，未计入论文结果。</p>
+          <p class="scope">六组 HappyWan 视频在投稿后生成，每组使用相同设置独立采样，未计入论文结果。两组 LTX 2.5 视频来自论文的改进实验。</p>
         </div>
       </div>
       <section class="study" id="refinement-results" data-study="refinement" aria-labelledby="preference-title">
@@ -256,8 +256,54 @@
 
   <section id="benchmark" class="section wrap" aria-labelledby="bench-title">
     <div class="kicker">03 / Vibrics-Bench</div>
-    <h2 id="bench-title">改写提示词会带来多大变化？</h2>
-    <p class="lead">针对 <strong>240 个请求</strong>，我们交叉组合了 <strong>5 种提示词来源</strong> 和 <strong>5 个视频生成器</strong>，共生成 <strong>6,000 条视频</strong>。沿行比较同一生成器使用不同提示词的表现，沿列比较不同生成器使用相同提示词的表现。两位专家独立评估了其中 120 个请求对应的视频。</p>
+    <h2 id="bench-title">240 条请求，6,000 条视频</h2>
+    <p class="lead">Vibrics-Bench 收录了 15 个场景的开放式视频制作请求。用户可以要求一镜到底、把报告做成解说视频，或用现有素材重新剪辑。240 条请求中，有 148 条带有参考材料。</p>
+    <div class="bench-samples">
+      <div class="bench-tools">
+        <div class="switch" role="group" aria-label="选择请求的分组方式">
+          <button data-dimension="input_type" aria-pressed="true">8 种输入</button>
+          <button data-dimension="scenario" aria-pressed="false">15 个场景</button>
+          <button data-dimension="action" aria-pressed="false">3 类任务</button>
+        </div>
+        <div class="bench-downloads">
+          <a class="text-link" href="data/composition.csv" download>表 9 · CSV <svg><use href="#download"/></svg></a>
+          <a class="text-link" href="data/requests.csv" download>16 条英文样例 · CSV <svg><use href="#download"/></svg></a>
+        </div>
+      </div>
+      <div class="bench-grid">
+        <div class="bench-chart">
+          <div class="bench-key"><span>选择类别查看样例</span><span>请求数</span><span>占比</span></div>
+          <div id="categories" role="group" aria-label="选择类别，阅读对应的请求样例"></div>
+        </div>
+        <article class="request-paper" aria-labelledby="sample-title">
+          <div class="sample-controls">
+            <span id="sample-id"></span>
+            <small id="sample-position"></small>
+            <button id="previous-sample" aria-label="上一类别"><svg><use href="#down"/></svg></button>
+            <button id="next-sample" aria-label="下一类别"><svg><use href="#down"/></svg></button>
+          </div>
+          <div id="sample" aria-live="polite" aria-atomic="true">
+            <h3 id="sample-title"></h3>
+            <blockquote id="sample-text"></blockquote>
+          </div>
+          <div class="sample-bottom">
+            <span id="sample-spec"></span>
+            <a class="text-link" id="sample-video" hidden>对比视频 <svg><use href="#jump"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <p class="note">审核人员逐条确认任务可行、参考材料可用，并明确时长、画幅比例和分辨率。148 条带参考材料的请求共引用 172 项素材。</p>
+    </div>
+    <div class="explanation bench-design">
+      <div>
+        <h3>25 条流水线，共用一套标准</h3>
+        <p>5 个生成器分别接收原始请求和 4 个改写版本。同一请求下的 25 条视频共用一套预先冻结的评分标准。在图 3 中横向看同一生成器对不同提示词的表现，纵向看不同生成器对同一提示词的表现。</p>
+      </div>
+      <div>
+        <h3>120 条请求接受专家盲评</h3>
+        <p>两位专家对照原始请求与参考材料，按照随机顺序观看隐去流水线名称的视频。两人分别用 0–10 分独立评价需求满足度、视觉质量和整体满意度。</p>
+      </div>
+    </div>
     <figure class="paper-figure" id="figure-3">
       <a class="plate" data-figure="3" href="assets/pipeline-comparison.webp">
         <img src="assets/pipeline-comparison.webp" width="2600" height="749" loading="lazy" alt="25 条流水线的综合效用、整体评价和专家评分。Seedance 和 HappyHorse 在三张图中均以直接生成得分最高。各图使用独立色阶。">

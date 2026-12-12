@@ -1,61 +1,4 @@
 {
-  "market": {
-    "title": "Floating market",
-    "duration": 10,
-    "start": 9.4,
-    "goal": "“Rise at the end to reveal the whole market.”",
-    "shots": [
-      [
-        "Water level",
-        0.8
-      ],
-      [
-        "Fruit stalls",
-        3.4
-      ],
-      [
-        "Bridge",
-        6.8
-      ],
-      [
-        "Market reveal",
-        9.4
-      ]
-    ],
-    "caption": "At 9.4 seconds the initial camera is still beneath the arch. The refined camera has cleared the bridge and risen high enough to see both banks and the canal beyond.",
-    "note": "The original request calls for a single shot with two distinct heights. The initial video spends its last seconds passing under the bridge. The refined video clears the arch earlier, leaving time for the camera to rise. These three clips come from the archived APE and LTX 2.5 experiment on request q_traj_005.",
-    "label": "Market reveal",
-    "anchor": "compare",
-    "freeform": "The Free-form video lifts slightly as the arch still frames the canal. At the same moment the refined video has already cleared the bridge and opened up a view of the market."
-  },
-  "sprint": {
-    "title": "Sprint",
-    "duration": 15,
-    "start": 10.5,
-    "goal": "“Show the whole run from the starting line to the finish.”",
-    "shots": [
-      [
-        "Start",
-        1.2
-      ],
-      [
-        "Sprint",
-        6.5
-      ],
-      [
-        "Finish line",
-        10.5
-      ],
-      [
-        "Closing shot",
-        14.5
-      ]
-    ],
-    "caption": "Both the initial and Free-form videos miss the finish. The revised plan reserves 9–12 seconds for the crossing. At 10.5 seconds the runner breaks the tape. The requested freeze frame is still missing.",
-    "note": "The APE prompt already included the finish. The initial video concentrated on the sprint. Vibrics-Refine makes the finish a separate frontal shot, then restores the branded closing shot. Utility scores come from Figure 11 of the paper.",
-    "label": "Finish line",
-    "anchor": "figure-11"
-  },
   "stage": {
     "title": "Solo dance",
     "label": "Solo dance",
@@ -229,5 +172,62 @@
     "label": "Market flight",
     "anchor": "happywan",
     "review": "At 8.4 s the camera flies over the bridge. The judge marked the underpass as met (R011). The low entry was unresolved, so the refined clip has no overall Utility score."
+  },
+  "market": {
+    "title": "Floating market",
+    "duration": 10,
+    "start": 9.4,
+    "goal": "“Rise at the end to reveal the whole market.”",
+    "shots": [
+      [
+        "Water level",
+        0.8
+      ],
+      [
+        "Fruit stalls",
+        3.4
+      ],
+      [
+        "Bridge",
+        6.8
+      ],
+      [
+        "Market reveal",
+        9.4
+      ]
+    ],
+    "caption": "At 9.4 seconds the initial camera is still beneath the arch. The refined camera has cleared the bridge and risen high enough to see both banks and the canal beyond.",
+    "note": "The original request calls for a single shot with two distinct heights. The initial video spends its last seconds passing under the bridge. The refined video clears the arch earlier, leaving time for the camera to rise. These three clips come from the archived APE and LTX 2.5 experiment on request q_traj_005.",
+    "label": "Market reveal",
+    "anchor": "market-reveal",
+    "freeform": "The Free-form video lifts slightly as the arch still frames the canal. At the same moment the refined video has already cleared the bridge and opened up a view of the market."
+  },
+  "sprint": {
+    "title": "Sprint",
+    "duration": 15,
+    "start": 10.5,
+    "goal": "“Show the whole run from the starting line to the finish.”",
+    "shots": [
+      [
+        "Start",
+        1.2
+      ],
+      [
+        "Sprint",
+        6.5
+      ],
+      [
+        "Finish line",
+        10.5
+      ],
+      [
+        "Closing shot",
+        14.5
+      ]
+    ],
+    "caption": "Both the initial and Free-form videos miss the finish. The revised plan reserves 9–12 seconds for the crossing. At 10.5 seconds the runner breaks the tape. The requested freeze frame is still missing.",
+    "note": "The APE prompt already included the finish. The initial video concentrated on the sprint. Vibrics-Refine makes the finish a separate frontal shot, then restores the branded closing shot. Utility scores come from Figure 11 of the paper.",
+    "label": "Finish line",
+    "anchor": "figure-11"
   }
 }

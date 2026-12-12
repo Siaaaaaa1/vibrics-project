@@ -732,5 +732,416 @@ window.VIBRICS_PAPER = {
       "brand_ending": "met",
       "freeze_frame": "missed"
     }
+  ],
+  "composition": [
+    {
+      "dimension": "input_type",
+      "category": "Text only",
+      "count": "92",
+      "share_pct": "38.33",
+      "example_id": "q_traj_003"
+    },
+    {
+      "dimension": "input_type",
+      "category": "Documents",
+      "count": "45",
+      "share_pct": "18.75",
+      "example_id": "q_mg_004"
+    },
+    {
+      "dimension": "input_type",
+      "category": "Reference images or videos",
+      "count": "34",
+      "share_pct": "14.17",
+      "example_id": "q_news_003"
+    },
+    {
+      "dimension": "input_type",
+      "category": "Source videos",
+      "count": "26",
+      "share_pct": "10.83",
+      "example_id": "q_travel_024"
+    },
+    {
+      "dimension": "input_type",
+      "category": "Mixed inputs",
+      "count": "18",
+      "share_pct": "7.50",
+      "example_id": "q_edit_011"
+    },
+    {
+      "dimension": "input_type",
+      "category": "Audio",
+      "count": "11",
+      "share_pct": "4.58",
+      "example_id": "q_drama_021"
+    },
+    {
+      "dimension": "input_type",
+      "category": "Links",
+      "count": "10",
+      "share_pct": "4.17",
+      "example_id": "q_know_055"
+    },
+    {
+      "dimension": "input_type",
+      "category": "First or last frames",
+      "count": "4",
+      "share_pct": "1.67",
+      "example_id": "q_i2v_001"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Advertising and marketing",
+      "count": "27",
+      "share_pct": "11.25",
+      "example_id": "q_ad_008"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Short drama",
+      "count": "25",
+      "share_pct": "10.42",
+      "example_id": "q_drama_021"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Motion graphics and UI",
+      "count": "21",
+      "share_pct": "8.75",
+      "example_id": "q_mg_004"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Popular science",
+      "count": "21",
+      "share_pct": "8.75",
+      "example_id": "q_know_055"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Dance and music video",
+      "count": "21",
+      "share_pct": "8.75",
+      "example_id": "q_dance_008"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Education and training",
+      "count": "18",
+      "share_pct": "7.50",
+      "example_id": "q_edu_030"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Video editing",
+      "count": "15",
+      "share_pct": "6.25",
+      "example_id": "q_edit_011"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Camera movement",
+      "count": "15",
+      "share_pct": "6.25",
+      "example_id": "q_traj_003"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Corporate and business",
+      "count": "14",
+      "share_pct": "5.83",
+      "example_id": "q_biz_018"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Travel and lifestyle",
+      "count": "13",
+      "share_pct": "5.42",
+      "example_id": "q_travel_024"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Entertainment and culture",
+      "count": "12",
+      "share_pct": "5.00",
+      "example_id": "q_ent_009"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Public service",
+      "count": "12",
+      "share_pct": "5.00",
+      "example_id": "q_gov_020"
+    },
+    {
+      "dimension": "scenario",
+      "category": "News",
+      "count": "12",
+      "share_pct": "5.00",
+      "example_id": "q_news_003"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Healthcare",
+      "count": "10",
+      "share_pct": "4.17",
+      "example_id": "q_med_008"
+    },
+    {
+      "dimension": "scenario",
+      "category": "Frame-conditioned",
+      "count": "4",
+      "share_pct": "1.67",
+      "example_id": "q_i2v_001"
+    },
+    {
+      "dimension": "action",
+      "category": "Direct generation",
+      "count": "182",
+      "share_pct": "75.83",
+      "example_id": "q_edu_030"
+    },
+    {
+      "dimension": "action",
+      "category": "Edit or composite",
+      "count": "38",
+      "share_pct": "15.83",
+      "example_id": "q_edit_011"
+    },
+    {
+      "dimension": "action",
+      "category": "Effect enhancement",
+      "count": "20",
+      "share_pct": "8.33",
+      "example_id": "q_traj_006"
+    },
+    {
+      "dimension": "attached_media",
+      "category": "Document or other file",
+      "count": "53",
+      "share_pct": "30.81",
+      "example_id": ""
+    },
+    {
+      "dimension": "attached_media",
+      "category": "Reference image",
+      "count": "46",
+      "share_pct": "26.74",
+      "example_id": ""
+    },
+    {
+      "dimension": "attached_media",
+      "category": "Reference video",
+      "count": "31",
+      "share_pct": "18.02",
+      "example_id": ""
+    },
+    {
+      "dimension": "attached_media",
+      "category": "Reference audio",
+      "count": "21",
+      "share_pct": "12.21",
+      "example_id": ""
+    },
+    {
+      "dimension": "attached_media",
+      "category": "Link",
+      "count": "15",
+      "share_pct": "8.72",
+      "example_id": ""
+    },
+    {
+      "dimension": "attached_media",
+      "category": "First frame",
+      "count": "4",
+      "share_pct": "2.33",
+      "example_id": ""
+    },
+    {
+      "dimension": "attached_media",
+      "category": "Last frame",
+      "count": "2",
+      "share_pct": "1.16",
+      "example_id": ""
+    }
+  ],
+  "requests": [
+    {
+      "id": "q_traj_003",
+      "title": "Through the flowers in one shot",
+      "input_type": "Text only",
+      "scenario": "Camera movement",
+      "action": "Direct generation",
+      "duration_s": "10",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Make a 10-second continuous shot in 16:9 at 720p. Start at the bottom of a patch of flowers, push forward close to the petals, pass a bee, and come out above the flowers. Skip the separate slow-motion dandelion shot."
+    },
+    {
+      "id": "q_mg_004",
+      "title": "An animated annual dashboard",
+      "input_type": "Documents",
+      "scenario": "Motion graphics and UI",
+      "action": "Direct generation",
+      "duration_s": "15",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Follow the attached data visualization guidelines for a 15-second dashboard animation in 16:9 at 720p. Use deep blue #0A1628 for the background and neon blue #00D4FF for the main figures. Animate GMV from 42.3 million in January to 112.8 million in December, and DAU from 850,000 to 2.15 million. Build up the bar chart layer by layer and end on the annual summary."
+    },
+    {
+      "id": "q_news_003",
+      "title": "Match the crowd in the reference",
+      "input_type": "Reference images or videos",
+      "scenario": "News",
+      "action": "Direct generation",
+      "duration_s": "10",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Use this image for a 10-second news clip in 16:9 at 720p. From behind, show a group of businesspeople crossing large pale gray square tiles toward the entrance in a glass facade. Use cool white overcast light and match the suit colors in the reference."
+    },
+    {
+      "id": "q_travel_024",
+      "title": "A city from above",
+      "input_type": "Source videos",
+      "scenario": "Travel and lifestyle",
+      "action": "Edit or composite",
+      "duration_s": "10",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Cut this city footage down to 10 seconds in 16:9 at 720p. Use only the overhead shots already in the clip: the circular interchange and buildings, traffic at the crossroads, and white clouds in the distance. Leave out the riverside path."
+    },
+    {
+      "id": "q_edit_011",
+      "title": "A snowy landscape set to drums",
+      "input_type": "Mixed inputs",
+      "scenario": "Video editing",
+      "action": "Edit or composite",
+      "duration_s": "10",
+      "aspect_ratio": "9:16",
+      "resolution": "720p",
+      "request": "Use the snowy aerial footage and the supplied drumbeat to make a 10-second scenery video with a traditional Chinese look, in 9:16 portrait. Show the snow-covered terrain, exposed rocky ridges, distant snowy peaks, and dark clouds. Add a traditional-style filter and captions with classical Chinese poetry."
+    },
+    {
+      "id": "q_drama_021",
+      "title": "Dinner without dialogue",
+      "input_type": "Audio",
+      "scenario": "Short drama",
+      "action": "Direct generation",
+      "duration_s": "5",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Make a 5-second pixel-art family short in 16:9 at 720p. A father and son sit across from each other at the dinner table without speaking. Use the attached violin track to set the mood."
+    },
+    {
+      "id": "q_know_055",
+      "title": "A tour of the solar system",
+      "input_type": "Links",
+      "scenario": "Popular science",
+      "action": "Direct generation",
+      "duration_s": "15",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Use the attached introduction to the solar system to make a cinematic 15-second explainer in 16:9 at 720p. Start at the Sun, then label Mercury, Venus, and Earth in order with their names and approximate diameters: 4,879 km, 12,104 km, and 12,756 km. Sweep past Mars and the outer planets in a single shot. Render the starfield with a cinematic look."
+    },
+    {
+      "id": "q_i2v_001",
+      "title": "Start from a garden photograph",
+      "input_type": "First or last frames",
+      "scenario": "Frame-conditioned",
+      "action": "Direct generation",
+      "duration_s": "10",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Use this garden image as the opening frame of a 10-second video in 16:9 landscape at 720p. Let butterflies flit among the flowers in the sunshine as the camera slowly pushes in. Keep the mood warm and soothing, and preserve the wide flower bed in the first frame without cropping it to portrait."
+    },
+    {
+      "id": "q_ad_008",
+      "title": "A sprint from start to finish",
+      "input_type": "Text only",
+      "scenario": "Advertising and marketing",
+      "action": "Direct generation",
+      "duration_s": "15",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Make a high-energy 15-second Nike sports ad in 16:9 landscape that captures the “JustDoIt” spirit. Show the whole run from the starting line to the finish, with slow-motion shots of sweat flying, a strong beat, and warm, high-contrast colors. Freeze on the athlete's determined eyes as they cross the finish line and show the Nike Swoosh."
+    },
+    {
+      "id": "q_dance_008",
+      "title": "A solo under a moving spotlight",
+      "input_type": "Text only",
+      "scenario": "Dance and music video",
+      "action": "Direct generation",
+      "duration_s": "15",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Make a 15-second contemporary dance video in 16:9 at 720p. On an empty stage, the dancer improvises from a curled-up position to an extended pose. Let the light and shadow follow the body's rhythm and move from dark to bright. Use low cello music to take the mood from tension to release. Film from above to trace the dancer's path. Freeze on the extended pose at the end as the lighting draws in."
+    },
+    {
+      "id": "q_edu_030",
+      "title": "Two shapes, two formulas",
+      "input_type": "Text only",
+      "scenario": "Education and training",
+      "action": "Direct generation",
+      "duration_s": "10",
+      "aspect_ratio": "9:16",
+      "resolution": "720p",
+      "request": "Make a 10-second cyber-style geometry animation in 9:16 at 720p. Draw a triangle and a circle in neon lines and label them with just two formulas: S=ah/2 for the triangle and S=πr² for the circle."
+    },
+    {
+      "id": "q_biz_018",
+      "title": "A digital human in customer service",
+      "input_type": "Documents",
+      "scenario": "Corporate and business",
+      "action": "Direct generation",
+      "duration_s": "10",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Use the attached report to make a 10-second video for clients in 16:9 landscape at 720p. Give it the feel of a screen recording, from modeling a digital human to showing it in use in a customer service interface. Explain what digital humans do in plain language."
+    },
+    {
+      "id": "q_ent_009",
+      "title": "A convention in pixel art",
+      "input_type": "Documents",
+      "scenario": "Entertainment and culture",
+      "action": "Direct generation",
+      "duration_s": "10",
+      "aspect_ratio": "9:16",
+      "resolution": "720p",
+      "request": "Use the attached convention notes to make a 10-second pixel-art video in 9:16 at 720p. Use 8-bit color blocks to show only the venue, cosplay, and stage, and add scanlines."
+    },
+    {
+      "id": "q_gov_020",
+      "title": "A visit to a vaccination clinic",
+      "input_type": "Text only",
+      "scenario": "Public service",
+      "action": "Direct generation",
+      "duration_s": "10",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Make a 10-second cartoon public service video about vaccination, in 16:9 at 720p. Use warm colors. Show the vaccination queue, the medical staff doing their checks, and the observation period after vaccination, in that order. Put the precautions in large on-screen text."
+    },
+    {
+      "id": "q_med_008",
+      "title": "Three ingredients in close-up",
+      "input_type": "Text only",
+      "scenario": "Healthcare",
+      "action": "Direct generation",
+      "duration_s": "10",
+      "aspect_ratio": "9:16",
+      "resolution": "720p",
+      "request": "Shoot a 10-second close-up video to help my mom recognize goji berries, red dates, and astragalus. Use 9:16 portrait at 720p and light the ingredients like a food video."
+    },
+    {
+      "id": "q_traj_006",
+      "title": "A change of style over Beijing",
+      "input_type": "Text only",
+      "scenario": "Camera movement",
+      "action": "Effect enhancement",
+      "duration_s": "10",
+      "aspect_ratio": "16:9",
+      "resolution": "720p",
+      "request": "Make a 10-second camera move through Beijing in 16:9 at 720p. Descend from high above the Guomao CBD to the glazed-tile roof ridge of the Forbidden City's Meridian Gate. Add a traditional Chinese-style filter partway through the move."
+    }
   ]
 };

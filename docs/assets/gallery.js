@@ -303,6 +303,7 @@ function initGallery(cases, sprint) {
     }
   }
   function fromHash() {
+    if (location.hash === '#compare') return names[0];
     if (location.hash === '#figure-10') return 'sprint';
     return names.find(key => '#' + cases[key].anchor === location.hash);
   }
@@ -315,7 +316,7 @@ function initGallery(cases, sprint) {
   });
   const options = names.map(key => {
     const spec = cases[key], button = make('button'), img = make('img');
-    if (!['market','sprint'].includes(key)) {
+    if (!document.getElementById(spec.anchor)) {
       const anchor = make('span');
       anchor.id = spec.anchor;
       anchor.className = 'gallery-anchor';

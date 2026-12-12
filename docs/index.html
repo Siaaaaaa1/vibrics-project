@@ -65,7 +65,7 @@
   <section class="opening" aria-labelledby="title">
     <div class="wrap">
       <div class="intro">
-        <h1 id="title"><strong>Vibrics</strong><span>Evaluating, Diagnosing, and Refining Video Generation Pipelines</span></h1>
+        <h1 id="title" lang="en"><strong>Vibrics</strong><span class="visually-hidden">: </span><span>Evaluating, Diagnosing, and Refining Video Generation Pipelines</span></h1>
         <div class="authors">
           <span>Haowen Gao<sup>1,2</sup></span> <span>Haoran Chen<sup>3</sup></span> <span>Yuexiang Xie<sup>3</sup></span> <span>Can Wang<sup>3</sup></span> <span>Shasha Guo<sup>1</sup></span>
           <span>Liang Pang<sup>1,*</sup></span><br>
@@ -93,7 +93,7 @@
           </a></li>
           <li><a href="#benchmark">
             <h2><span>03</span> Vibrics-Bench <svg><use href="#jump"/></svg></h2>
-            <p>Compare five prompt sources and five generators on 240 requests.</p>
+            <p>Explore 240 production requests across 8 input types and 15 scenarios.</p>
             <div><strong>6,000</strong> videos across 25 pipelines</div>
           </a></li>
         </ol>
@@ -151,17 +151,17 @@
     <div class="wrap">
       <div class="kicker">02 / Vibrics-Refine</div>
       <h2 id="refine-title">How a diagnosis changes the shot</h2>
-      <p class="lead">When a video misses a key moment, Vibrics-Refine revises the shot plan. Follow the camera as it clears a bridge, watch a runner break the tape or see a dancer hold the final pose.</p>
+      <p class="lead">When a video misses a key moment, Vibrics-Refine revises the shot plan. Watch a dancer hold the final pose, a camera rise above a market and a runner break the tape.</p>
       <div class="cinema" id="compare">
         <div class="gallery-head">
           <h3>Video comparisons <span id="case-count"></span></h3>
           <div class="gallery-end"><a class="language" data-language href="zh.html" lang="zh-CN" hreflang="zh-CN">&#20013;&#25991;</a><button type="button" id="playlist" aria-pressed="false"><svg><use href="#play"/></svg><span>Play all</span><small></small></button></div>
         </div>
-        <div class="gallery-groups" aria-hidden="true"><span>LTX 2.5</span><span>HappyWan · Supplementary runs</span></div>
+        <div class="gallery-groups" aria-hidden="true"><span>HappyWan</span><span>LTX 2.5</span></div>
         <div class="case-picker" role="group" aria-label="Video comparisons"></div>
         <div id="comparison">
           <div class="request-line">
-            <h3 id="case-goal">“Rise at the end to reveal the whole market.”</h3>
+            <h3 id="case-goal">Hold the final pose as the light closes in.</h3>
             <button type="button" id="repeat" aria-pressed="false" title="Loop the featured moment"><svg><use href="#reset"/></svg><span>Loop moment</span></button>
           </div>
           <div class="plan" id="figure-10">
@@ -172,14 +172,14 @@
             <div class="screen" id="screen">
               <div class="films">
                 <div class="film">
-                  <video muted playsinline preload="none" poster="media/market/initial.jpg" id="before" aria-label="Initial market video" aria-describedby="case-description"></video>
+                  <video muted playsinline preload="none" poster="media/stage/direct.jpg" id="before" aria-label="Direct solo dance video" aria-describedby="case-description"></video>
                   <div class="film-top">
-                    <label class="baseline"><select aria-label="Comparison video" id="baseline"><option value="initial">Initial</option><option value="free-form">Free-form</option></select><svg><use href="#down"/></svg></label>
+                    <label class="baseline fixed"><select disabled aria-label="Comparison video" id="baseline"><option value="initial">Direct</option><option value="free-form">Free-form</option></select><svg><use href="#down"/></svg></label>
                     <span class="score" hidden>Utility <b id="left-score">64.69</b></span>
                   </div>
                 </div>
                 <div class="film">
-                  <video muted playsinline preload="none" poster="media/market/refined.jpg" id="after" aria-label="Vibrics-Refine market video" aria-describedby="case-description"></video>
+                  <video muted playsinline preload="none" poster="media/stage/refined.jpg" id="after" aria-label="Vibrics-Refine solo dance video" aria-describedby="case-description"></video>
                   <div class="film-top">
                     <span class="refined"><img width="17" height="15" src="assets/favicon.svg" alt="">Vibrics-Refine</span>
                     <span class="score" hidden>Utility <b id="right-score">77.63</b></span>
@@ -189,18 +189,18 @@
               <div class="transport">
                 <button id="play-button" aria-label="Play both videos" title="Play both videos"><svg><use href="#play"/></svg></button>
                 <button id="restart" aria-label="Restart from the beginning" title="Restart"><svg><use href="#reset"/></svg></button>
-                <output id="time" for="seek">9.4</output>
-                <div class="track"><input id="seek" aria-label="Seek both videos in seconds" type="range" min="0" max="10" value="9.4" step="0.05"></div>
-                <span class="end">10.0 s</span>
+                <output id="time" for="seek">13.1</output>
+                <div class="track"><input id="seek" aria-label="Seek both videos in seconds" type="range" min="0" max="15" value="13.1" step="0.05"></div>
+                <span class="end">15.0 s</span>
                 <button id="audio" aria-label="Play refined audio" title="Play refined audio"><svg><use href="#mute"/></svg><span>Sound</span></button>
                 <button id="fullscreen" aria-label="Toggle full screen" title="Toggle full screen"><svg><use href="#expand"/></svg></button>
               </div>
-              <div id="media-error" role="status" hidden>Open the clips separately in an MP4 player. <a id="fallback-left" href="media/market/initial.mp4">Baseline</a> · <a id="fallback-right" href="media/market/refined.mp4">Vibrics-Refine</a></div>
-              <noscript><a href="media/market/initial.mp4">Initial</a> · <a href="media/market/free-form.mp4">Free-form</a> · <a href="media/market/refined.mp4">Vibrics-Refine</a></noscript>
+              <div id="media-error" role="status" hidden>Open the clips separately in an MP4 player. <a id="fallback-left" href="media/stage/direct.mp4">Baseline</a> · <a id="fallback-right" href="media/stage/refined.mp4">Vibrics-Refine</a></div>
+              <noscript><a href="media/stage/direct.mp4">Direct</a> · <a href="media/stage/refined.mp4">Vibrics-Refine</a></noscript>
             </div>
             <figcaption aria-live="polite">
-              <div class="caption-label" id="case-origin">APE × LTX 2.5</div>
-              <p id="case-description">At 9.4 seconds, the initial camera is still under the arch. The refined view has cleared the bridge and risen above both banks.</p>
+              <div class="caption-label" id="case-origin">Direct × HappyWan</div>
+              <p id="case-description">At 13.1 s the dancer in the Direct clip is still turning. The refined dancer holds a full stretch as the light narrows to a circle. Compare the last two markers to see the change.</p>
             </figcaption>
           </figure>
           <details id="case-evidence">
@@ -224,12 +224,12 @@
               </details>
             </div>
             <div class="case-links">
-              <a id="case-source" href="data/market.json" target="_blank" rel="noopener"><span>Case data</span> <svg><use href="#arrow"/></svg></a>
+              <a id="case-source" href="data/stage.json" target="_blank" rel="noopener"><span>Case data</span> <svg><use href="#arrow"/></svg></a>
               <a id="case-rubric" target="_blank" rel="noopener" hidden>Frozen rubric <svg><use href="#arrow"/></svg></a>
               <div id="case-files"></div>
             </div>
           </details>
-          <p class="scope">The two LTX 2.5 comparisons come from the refinement study. The six HappyWan pairs were generated after submission with matched settings and independent sampling. They are separate from the paper results.</p>
+          <p class="scope">We generated the six HappyWan pairs after submission using matched settings and independent samples. The two LTX 2.5 comparisons come from the paper’s refinement study.</p>
         </div>
       </div>
       <section class="study" id="refinement-results" data-study="refinement" aria-labelledby="preference-title">
@@ -256,8 +256,54 @@
 
   <section id="benchmark" class="section wrap" aria-labelledby="bench-title">
     <div class="kicker">03 / Vibrics-Bench</div>
-    <h2 id="bench-title">How much does the rewrite matter?</h2>
-    <p class="lead">Each of <strong>240 requests</strong> goes through <strong>five prompt sources</strong> and <strong>five generators</strong>, producing <strong>6,000 videos</strong>. Each row compares prompts for the same generator. Each column compares generators on the same prompts. Two experts independently rated videos for 120 of the requests.</p>
+    <h2 id="bench-title">240 requests, 6,000 videos</h2>
+    <p class="lead">Vibrics-Bench spans 15 production scenarios. Its open-ended requests range from filming a continuous shot to turning a report into an explainer or recutting a video. Of the 240 requests, 148 include references.</p>
+    <div class="bench-samples">
+      <div class="bench-tools">
+        <div class="switch" role="group" aria-label="Group benchmark requests by">
+          <button data-dimension="input_type" aria-pressed="true">8 input types</button>
+          <button data-dimension="scenario" aria-pressed="false">15 scenarios</button>
+          <button data-dimension="action" aria-pressed="false">3 tasks</button>
+        </div>
+        <div class="bench-downloads">
+          <a class="text-link" href="data/composition.csv" download>Table 9 · CSV <svg><use href="#download"/></svg></a>
+          <a class="text-link" href="data/requests.csv" download>16 sample requests · CSV <svg><use href="#download"/></svg></a>
+        </div>
+      </div>
+      <div class="bench-grid">
+        <div class="bench-chart">
+          <div class="bench-key"><span>Select a category</span><span>Requests</span><span>Share</span></div>
+          <div id="categories" role="group" aria-label="Choose a category to read a sample request"></div>
+        </div>
+        <article class="request-paper" aria-labelledby="sample-title">
+          <div class="sample-controls">
+            <span id="sample-id"></span>
+            <small id="sample-position"></small>
+            <button id="previous-sample" aria-label="Previous category"><svg><use href="#down"/></svg></button>
+            <button id="next-sample" aria-label="Next category"><svg><use href="#down"/></svg></button>
+          </div>
+          <div id="sample" aria-live="polite" aria-atomic="true">
+            <h3 id="sample-title"></h3>
+            <blockquote id="sample-text"></blockquote>
+          </div>
+          <div class="sample-bottom">
+            <span id="sample-spec"></span>
+            <a class="text-link" id="sample-video" hidden>Compare clips <svg><use href="#jump"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <p class="note">Reviewers checked the feasibility of each request and access to all 172 references, then specified duration, aspect ratio and resolution.</p>
+    </div>
+    <div class="explanation bench-design">
+      <div>
+        <h3>One rubric for 25 pipelines</h3>
+        <p>Five generators each receive the original request and four rewrites. All 25 videos share one frozen rubric. Read across a row in Figure 3 to compare prompts, or down a column to compare generators.</p>
+      </div>
+      <div>
+        <h3>Expert ratings on 120 requests</h3>
+        <p>Two experts saw the requests and references, then watched videos in random order with pipeline names hidden. Each independently rated fulfillment, visual quality and overall satisfaction on a 0–10 scale.</p>
+      </div>
+    </div>
     <figure class="paper-figure" id="figure-3">
       <a class="plate" data-figure="3" href="assets/pipeline-comparison.webp">
         <img src="assets/pipeline-comparison.webp" width="2600" height="749" loading="lazy" alt="Utility, holistic and expert scores across 25 pipelines. Direct leads for Seedance and HappyHorse in all three panels. Each panel has its own color scale.">

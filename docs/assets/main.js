@@ -120,6 +120,62 @@ function figures() {
   });
 }
 
+// Each row in Table 9 opens a request from the corresponding category.
+function requestBrowser() {
+  const list = $('#categories');
+  const examples = new Map(data.requests.map(row => [row.id, row]));
+  const cases = Object.values(window.VIBRICS_CASES);
+  let rows, index;
+
+  function select(i) {
+    index = (i + rows.length) % rows.length;
+    const row = rows[index], sample = examples.get(row.example_id);
+    const selected = list.children[index];
+    for (const button of list.children) button.setAttribute('aria-pressed', String(button === selected));
+    const delta = selected.getBoundingClientRect().top - list.getBoundingClientRect().top;
+    if (delta < 0) list.scrollTop += delta;
+    else if (delta + selected.offsetHeight > list.clientHeight) list.scrollTop += delta + selected.offsetHeight - list.clientHeight;
+    $('#sample-id').textContent = sample.id;
+    $('#sample-position').textContent = (index + 1) + ' / ' + rows.length;
+    $('#sample-title').textContent = t(sample.title);
+    $('#sample-text').textContent = t(sample.request);
+    $('#sample-spec').textContent = [t('{0} s', sample.duration_s), sample.aspect_ratio, sample.resolution].join('  ·  ');
+    const video = $('#sample-video');
+    const anchor = cases.find(item => item.taskId === sample.id)?.anchor;
+    video.hidden = !anchor;
+    if (anchor) video.href = '#' + anchor;
+    else video.removeAttribute('href');
+  }
+
+  function group(dimension, position = 0) {
+    list.dataset.group = dimension;
+    rows = data.composition.filter(row => row.dimension === dimension);
+    const maximum = Math.max(...rows.map(row => Number(row.count)));
+    list.replaceChildren(...rows.map((row, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-controls', 'sample');
+      button.style.setProperty('--length', (100 * Number(row.count) / maximum) + '%');
+      const name = document.createElement('span');
+      name.textContent = t(row.category);
+      const bar = document.createElement('i');
+      const count = document.createElement('b');
+      count.textContent = row.count;
+      const share = document.createElement('small');
+      share.textContent = row.share_pct + '%';
+      button.append(name, bar, count, share);
+      button.addEventListener('click', () => select(i));
+      return button;
+    }));
+    list.scrollTop = 0;
+    select(position);
+  }
+  switcher('dimension', group);
+  $('#previous-sample').addEventListener('click', () => select(index - 1));
+  $('#next-sample').addEventListener('click', () => select(index + 1));
+  document.addEventListener('vibrics-language', () => group(rows[index].dimension, index));
+}
+
 function matrix(metric) {
   const subset = $('#subset').value;
   const full = subset === 'full_240';
@@ -174,6 +230,7 @@ async function copy(button) {
 }
 
 initGallery(window.VIBRICS_CASES, data.sprint);
+requestBrowser();
 figures();
 all('[data-study]').forEach(results);
 switcher('metric', matrix);

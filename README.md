@@ -4,6 +4,8 @@
 
 [Paper](https://arxiv.org/abs/2612.12662) · [Project page](https://siaaaaaa1.github.io/vibrics-project/) · [Chinese project page](https://siaaaaaa1.github.io/vibrics-project/zh.html) · [Reproduction guide](docs/REPRODUCIBILITY.md) · [BibTeX](CITATION.bib) · [Chinese README](README.zh-CN.md)
 
+[Hugging Face collection](https://huggingface.co/collections/gaohaowen/vibrics) · [Paper on Hugging Face](https://huggingface.co/papers/2612.12662) · [Interactive Space](https://huggingface.co/spaces/gaohaowen/Vibrics) · [Vibrics-Bench preview](https://huggingface.co/datasets/gaohaowen/Vibrics-Bench)
+
 Haowen Gao, Haoran Chen, Yuexiang Xie, Can Wang, Shasha Guo, Liang Pang, Xuanrui Lin, Zhaoyang Liu, Yaliang Li, Huawei Shen, Xueqi Cheng
 
 Vibrics freezes a rubric for each request before scoring any candidate. It checks the rewritten prompt, available process records and video to locate missed requirements. Vibrics-Refine uses that evidence to revise the production plan.

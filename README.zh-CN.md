@@ -2,6 +2,8 @@
 
 [论文](https://arxiv.org/abs/2612.12662) · [中文网页](https://siaaaaaa1.github.io/vibrics-project/zh.html) · [英文网页](https://siaaaaaa1.github.io/vibrics-project/) · [复现指南](docs/REPRODUCIBILITY.md) · [引用](CITATION.bib) · [English README](README.md)
 
+[Hugging Face 合集](https://huggingface.co/collections/gaohaowen/vibrics) · [论文讨论页](https://huggingface.co/papers/2612.12662) · [视频对比 Space](https://huggingface.co/spaces/gaohaowen/Vibrics) · [Vibrics-Bench 数据预览](https://huggingface.co/datasets/gaohaowen/Vibrics-Bench)
+
 Haowen Gao, Haoran Chen, Yuexiang Xie, Can Wang, Shasha Guo, Liang Pang, Xuanrui Lin, Zhaoyang Liu, Yaliang Li, Huawei Shen, Xueqi Cheng
 
 Vibrics 根据原始需求和参考材料制定评分标准，在查看候选视频进行评分前冻结标准。它对照改写后的提示词、可用过程记录和成片，定位需求在哪一步丢失。Vibrics-Refine 再据此调整拍摄计划和提示词。

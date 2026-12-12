@@ -11,6 +11,8 @@ tags:
 
 **Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines**
 
+[Dataset viewer](https://huggingface.co/datasets/gaohaowen/Vibrics-Bench) · [Interactive Space](https://huggingface.co/spaces/gaohaowen/Vibrics) · [Hugging Face paper](https://huggingface.co/papers/2612.12662)
+
 ## Dataset availability
 
 [Browse Vibrics-Bench](https://siaaaaaa1.github.io/vibrics-project/#benchmark) · [Paper](https://arxiv.org/abs/2612.12662) · [Request examples](https://siaaaaaa1.github.io/vibrics-project/data/requests.csv) · [Composition](https://siaaaaaa1.github.io/vibrics-project/data/composition.csv)

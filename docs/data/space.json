@@ -1,0 +1,188 @@
+{
+  "task_id": "q_know_036",
+  "request": "Make a 15-second cyber-style space explainer in 16:9 at 720p. Use cool cyan neon on a deep-space black background. Show only three scenes: a rocket lifting off with a trail of flame, a satellite with solar panels orbiting the blue Earth, and a space station truss gliding past in orbit.",
+  "references": [],
+  "standard": "space-rubric.json",
+  "source": "Supplementary HappyWan comparison. Independent samples, no fixed seed. Excluded from the paper results.",
+  "candidates": [
+    {
+      "id": "direct",
+      "video": "../media/space/direct.mp4",
+      "sha256": "8f22972101b4d78964d9c014386e8d6945ab7163bb47eaf973ddb0805fcbd872",
+      "prompt": "Make a 15-second cyber-style space explainer in 16:9 at 720p. Use cool cyan neon on a deep-space black background. Show only three scenes: a rocket lifting off with a trail of flame, a satellite with solar panels orbiting the blue Earth, and a space station truss gliding past in orbit.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    },
+    {
+      "id": "refined",
+      "video": "../media/space/refined.mp4",
+      "sha256": "cecfffe4463a16f97de538935775def373acb5d0f8f284b7cc3be9a0bdaf1154",
+      "prompt": "Global scene. A deep-space black background with cool cyan neon lighting accents. Cyber-style futuristic environment.\nSubjects. A white rocket on a launchpad surrounded by glowing cyan structures. A satellite with gold foil wrapping and extended solar panels orbiting Earth. A complex modular space station with dark solar arrays orbiting above clouds.\nVisual style. Cyberpunk, high-tech, neon-infused, explainer style.\n0–5 s. Wide shot of a white rocket on a launchpad at night, surrounded by glowing cyan lines and structures. Engines ignite with bright orange flames, producing large plumes of grey smoke as the camera slowly pushes in. Shot. Wide shot, slow push-in. Audio. Upbeat instrumental music begins.\n5–10 s. Hard cut to an orbital view of a satellite with gold foil wrapping and extended solar panels floating against the backdrop of Earth's illuminated surface. Camera pans slightly right while maintaining focus on the rotating satellite. Shot. Medium shot, slight pan right. Audio. Upbeat instrumental music continues.\n10–15 s. Hard cut to a complex modular space station featuring multiple cylindrical modules and extensive dark solar arrays orbiting above clouds-covered terrain. Camera tracks smoothly alongside it before panning away until only part of its structure remains visible near frame edge. Shot. Tracking shot, then pan away. Audio. Upbeat instrumental music concludes.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    }
+  ],
+  "original_rubric_sha256": "802232033e0f6d3487e691e69f045f31b9132ab20af4e5da201b66385c06d41c",
+  "public_rubric_sha256": "66774fdffb2c2a9b7e4fb124fa6ba6375a9eeb58abd5b2f85094848f4df77a12",
+  "note": "Only provider receipts were removed when generating the public rubric. Criteria and Craft dimensions are identical.",
+  "plan": {
+    "rationale": "The previous video generation successfully captured the requested cyber-style aesthetic, scene composition, and subject matter. The only failure was a minor duration discrepancy (15.04s vs 15.00s). To refine this, I will explicitly instruct the generator to enforce a strict 15-second limit for each scene segment in the event plan. This ensures the total duration is exactly 15 seconds while preserving all other successful visual elements.",
+    "setup": {
+      "global_scene": "A deep-space black background with cool cyan neon lighting accents. Cyber-style futuristic environment.",
+      "subjects": [
+        "A white rocket on a launchpad surrounded by glowing cyan structures.",
+        "A satellite with gold foil wrapping and extended solar panels orbiting Earth.",
+        "A complex modular space station with dark solar arrays orbiting above clouds."
+      ],
+      "visual_style": "Cyberpunk, high-tech, neon-infused, explainer style."
+    },
+    "events": [
+      {
+        "start_s": 0,
+        "end_s": 5,
+        "action": "Wide shot of a white rocket on a launchpad at night, surrounded by glowing cyan lines and structures. Engines ignite with bright orange flames, producing large plumes of grey smoke as the camera slowly pushes in.",
+        "shot": "Wide shot, slow push-in.",
+        "audio": "Upbeat instrumental music begins."
+      },
+      {
+        "start_s": 5,
+        "end_s": 10,
+        "action": "Hard cut to an orbital view of a satellite with gold foil wrapping and extended solar panels floating against the backdrop of Earth's illuminated surface. Camera pans slightly right while maintaining focus on the rotating satellite.",
+        "shot": "Medium shot, slight pan right.",
+        "audio": "Upbeat instrumental music continues."
+      },
+      {
+        "start_s": 10,
+        "end_s": 15,
+        "action": "Hard cut to a complex modular space station featuring multiple cylindrical modules and extensive dark solar arrays orbiting above clouds-covered terrain. Camera tracks smoothly alongside it before panning away until only part of its structure remains visible near frame edge.",
+        "shot": "Tracking shot, then pan away.",
+        "audio": "Upbeat instrumental music concludes."
+      }
+    ]
+  },
+  "observations": {
+    "direct": {
+      "properties": {
+        "duration_s": 15.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.9166666666666666,
+        "craft": 0.725,
+        "utility": 0.8208333333333333,
+        "craft_dimensions": {
+          "rendering_quality": 0.6,
+          "text_presentation": null,
+          "visual_composition": 0.8,
+          "physical_and_motion_quality": 0.75,
+          "cinematography": 0.7,
+          "subject_consistency": 0.7,
+          "artifacts": 0.8
+        }
+      }
+    },
+    "refined": {
+      "properties": {
+        "duration_s": 15.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.9166666666666666,
+        "craft": 0.7291666666666666,
+        "utility": 0.8229166666666666,
+        "craft_dimensions": {
+          "rendering_quality": 0.7,
+          "text_presentation": null,
+          "visual_composition": 0.725,
+          "physical_and_motion_quality": 0.7,
+          "cinematography": 0.4,
+          "subject_consistency": 0.8500000000000001,
+          "artifacts": 1.0
+        }
+      }
+    }
+  },
+  "video_judgments": {
+    "R001": {
+      "direct": "not_met",
+      "refined": "not_met"
+    },
+    "R002": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R003": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R004": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R005": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R006": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R007": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R008": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R009": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R010": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R011": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R012": {
+      "direct": "met",
+      "refined": "met"
+    }
+  },
+  "scene_review": {
+    "cue": 11.5,
+    "goal": "Show a launch, a satellite and a station in three scenes.",
+    "observation": "The Direct view keeps the station at a distance against Earth. The revised pass brings the truss across the foreground, with the solar panels reaching the edges of the frame.",
+    "diagnosis": "Both clips follow the requested three-scene sequence. The plan gives each scene five seconds. It specifies an orbital view for the satellite, followed by a tracking shot alongside the station.",
+    "review": "The Direct clip already contains all three scenes. This pair illustrates shot scale and composition."
+  }
+}

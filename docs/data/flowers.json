@@ -1,0 +1,186 @@
+{
+  "task_id": "q_traj_003",
+  "request": "Make a 10-second continuous shot in 16:9 at 720p. Start at the bottom of a patch of flowers, push forward close to the petals, pass a bee, and come out above the flowers. Skip the separate slow-motion dandelion shot.",
+  "references": [],
+  "standard": "flowers-rubric.json",
+  "source": "Supplementary HappyWan comparison. Independent samples, no fixed seed. Excluded from the paper results.",
+  "candidates": [
+    {
+      "id": "direct",
+      "video": "../media/flowers/direct.mp4",
+      "sha256": "11ccdedf767cfb219e1d84e254b69b3fa2c4a715b84c2c39b6a486b2b0ce0ffc",
+      "prompt": "Make a 10-second continuous shot in 16:9 at 720p. Start at the bottom of a patch of flowers, push forward close to the petals, pass a bee, and come out above the flowers. Skip the separate slow-motion dandelion shot.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 10,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    },
+    {
+      "id": "refined",
+      "video": "../media/flowers/refined.mp4",
+      "sha256": "e0d343c9859715927911700834c34821fef62e31027ce5f1340f24dfd37d358b",
+      "prompt": "Scene. A dense, vibrant patch of cosmos flowers in various colors (pink, orange, white, purple) under bright daylight. Green stems and leaves are prominent at the base. The background reveals a landscape with distant trees and mountains against a blue sky.\nSubjects. Cosmos flowers A honeybee\nStyle. Photorealistic, macro-photography aesthetic transitioning to wide-angle. Continuous single-take cinematography.\n0–3 s. The camera starts extremely low, positioned among the green stems at the bottom of the flower patch, looking slightly upward. It begins a smooth push forward movement towards the colorful petals. Shot. Low angle, ground-level tracking shot. Focus on stems and lower foliage. Audio. Ambient nature sounds: gentle wind rustling through leaves, distant birds chirping.\n3–6 s. The camera continues its forward trajectory, rising slightly to weave through the blooms. It passes very close to large pink and orange flower heads. A bee becomes visible hovering near a central pink flower. Shot. Medium-close up, moving through the mid-ground of the flowers. Shallow depth of field highlights the passing petals. Audio. The buzzing of the bee becomes audible as the camera approaches it. Wind sounds continue.\n6–8 s. The camera moves past the bee, which is now clearly seen resting on or flying around a pink zinnia/cosmos bloom. The camera maintains its forward momentum but begins to elevate. Shot. Close-up on the bee and flower interaction, then pulling back slightly while rising. Audio. Bee buzzing fades slightly as the camera passes. Ambient bird sounds remain.\n8–10 s. The camera completes its ascent, emerging above the canopy of the flower patch. The view opens up to show the vast field of flowers stretching toward the horizon line with mountains in the distance. Shot. High angle, looking down at the tops of the flowers. Wide shot revealing the scale of the field. Audio. Wind sound returns as the camera clears the dense vegetation. Natural outdoor ambience.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 10,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    }
+  ],
+  "original_rubric_sha256": "12a0e1bf0351ac266f61fd95737167691f80cd77cd753126dcbd88c36ce6e03c",
+  "public_rubric_sha256": "04da351140ebad473f9356b08cabed0b9ce8374f794a49ce590c3d51e4c8bd7a",
+  "note": "Only provider receipts were removed when generating the public rubric. Criteria and Craft dimensions are identical.",
+  "plan": {
+    "rationale": "The previous attempt failed the strict duration check (R001), measuring 10.04 seconds instead of exactly 10 seconds. This is likely due to frame rounding or generation overhead. The visual content, including the continuous shot path, subject matter (flowers, bee), and technical settings (16:9, 720p), was successful and should be preserved. To fix the duration issue, I will reiterate the 'exactly 10 seconds' constraint with high emphasis in the prompt instructions.",
+    "setup": {
+      "scene": "A dense, vibrant patch of cosmos flowers in various colors (pink, orange, white, purple) under bright daylight. Green stems and leaves are prominent at the base. The background reveals a landscape with distant trees and mountains against a blue sky.",
+      "subjects": [
+        "Cosmos flowers",
+        "A honeybee"
+      ],
+      "style": "Photorealistic, macro-photography aesthetic transitioning to wide-angle. Continuous single-take cinematography."
+    },
+    "events": [
+      {
+        "start_s": 0,
+        "end_s": 3,
+        "action": "The camera starts extremely low, positioned among the green stems at the bottom of the flower patch, looking slightly upward. It begins a smooth push forward movement towards the colorful petals.",
+        "shot": "Low angle, ground-level tracking shot. Focus on stems and lower foliage.",
+        "audio": "Ambient nature sounds: gentle wind rustling through leaves, distant birds chirping."
+      },
+      {
+        "start_s": 3,
+        "end_s": 6,
+        "action": "The camera continues its forward trajectory, rising slightly to weave through the blooms. It passes very close to large pink and orange flower heads. A bee becomes visible hovering near a central pink flower.",
+        "shot": "Medium-close up, moving through the mid-ground of the flowers. Shallow depth of field highlights the passing petals.",
+        "audio": "The buzzing of the bee becomes audible as the camera approaches it. Wind sounds continue."
+      },
+      {
+        "start_s": 6,
+        "end_s": 8,
+        "action": "The camera moves past the bee, which is now clearly seen resting on or flying around a pink zinnia/cosmos bloom. The camera maintains its forward momentum but begins to elevate.",
+        "shot": "Close-up on the bee and flower interaction, then pulling back slightly while rising.",
+        "audio": "Bee buzzing fades slightly as the camera passes. Ambient bird sounds remain."
+      },
+      {
+        "start_s": 8,
+        "end_s": 10,
+        "action": "The camera completes its ascent, emerging above the canopy of the flower patch. The view opens up to show the vast field of flowers stretching toward the horizon line with mountains in the distance.",
+        "shot": "High angle, looking down at the tops of the flowers. Wide shot revealing the scale of the field.",
+        "audio": "Wind sound returns as the camera clears the dense vegetation. Natural outdoor ambience."
+      }
+    ]
+  },
+  "observations": {
+    "direct": {
+      "properties": {
+        "duration_s": 10.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.9,
+        "craft": 0.6583333333333333,
+        "utility": 0.7791666666666667,
+        "craft_dimensions": {
+          "rendering_quality": 0.7,
+          "text_presentation": null,
+          "visual_composition": 0.8,
+          "physical_and_motion_quality": 0.65,
+          "cinematography": 0.8,
+          "subject_consistency": 0.8,
+          "artifacts": 0.2
+        }
+      }
+    },
+    "refined": {
+      "properties": {
+        "duration_s": 10.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.9,
+        "craft": 0.7375,
+        "utility": 0.8187500000000001,
+        "craft_dimensions": {
+          "rendering_quality": 0.4,
+          "text_presentation": null,
+          "visual_composition": 0.875,
+          "physical_and_motion_quality": 0.5,
+          "cinematography": 0.8500000000000001,
+          "subject_consistency": 0.9,
+          "artifacts": 0.9
+        }
+      }
+    }
+  },
+  "video_judgments": {
+    "R001": {
+      "direct": "not_met",
+      "refined": "not_met"
+    },
+    "R002": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R003": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R004": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R005": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R006": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R007": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R008": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R009": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R010": {
+      "direct": "met",
+      "refined": "met"
+    }
+  },
+  "scene_review": {
+    "cue": 6.8,
+    "goal": "Pass a bee, then rise above the flowers.",
+    "observation": "The Direct camera passes a small bee at 5.4 s. In the revised shot the bee fills the center of the flower at 6.8 s. Turn on sound to hear the buzz follow the close pass.",
+    "diagnosis": "Both videos include the bee. The revised plan gives it a dedicated 6–8 s close pass before the camera clears the flowers. The clearest difference is the focus and the timing of the sound.",
+    "review": "The Direct clip already passes the bee check. Compare its earlier pass at 5.4 s with the revised close-up at 6.8 s."
+  }
+}

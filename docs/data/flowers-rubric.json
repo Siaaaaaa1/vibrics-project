@@ -1,0 +1,233 @@
+{
+  "task_id": "q_traj_003",
+  "source": {
+    "request": "Make a 10-second continuous shot in 16:9 at 720p. Start at the bottom of a patch of flowers, push forward close to the petals, pass a bee, and come out above the flowers. Skip the separate slow-motion dandelion shot.",
+    "references": []
+  },
+  "criteria": [
+    {
+      "requirement": "The video duration is exactly 10 seconds.",
+      "source": "Make a 10-second continuous shot",
+      "stages": {
+        "video": {
+          "acceptance": "The clip lasts exactly 10 seconds.",
+          "evidence": "Stream metadata indicating total duration of 10 seconds.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "duration_s",
+            "operator": "eq",
+            "value": 10
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R001"
+    },
+    {
+      "requirement": "The video has a 16:9 aspect ratio.",
+      "source": "in 16:9",
+      "stages": {
+        "video": {
+          "acceptance": "The video has an aspect ratio of 16:9 (approximately 1.7778).",
+          "evidence": "Stream metadata showing width and height yielding a 16:9 ratio.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "aspect_ratio",
+            "operator": "eq",
+            "value": 1.7778
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R002"
+    },
+    {
+      "requirement": "The vertical resolution is 720p (height of 720 pixels).",
+      "source": "at 720p",
+      "stages": {
+        "video": {
+          "acceptance": "The video frame height is 720 pixels.",
+          "evidence": "Stream metadata showing height equals 720.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "height",
+            "operator": "eq",
+            "value": 720
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R003"
+    },
+    {
+      "requirement": "The shot is a single continuous take without cuts or edits.",
+      "source": "continuous shot",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly specifies a single continuous shot with no cuts.",
+          "evidence": "Text of the prompt."
+        },
+        "process": {
+          "acceptance": "The process does not introduce any cut transitions.",
+          "evidence": "Shot list or generation log showing one continuous take."
+        },
+        "video": {
+          "acceptance": "The entire 10-second sequence is presented as one unbroken camera take with no visible cuts, fades, or transitions.",
+          "evidence": "Visual inspection of the full video stream for any edit points.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R004"
+    },
+    {
+      "requirement": "The camera starts at the bottom of a patch of flowers.",
+      "source": "Start at the bottom of a patch of flowers",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly describes starting at the bottom of a patch of flowers.",
+          "evidence": "Text of the prompt."
+        },
+        "process": {
+          "acceptance": "The storyboard or shot plan indicates the camera starts at the bottom of a flower patch.",
+          "evidence": "Storyboard or shot plan."
+        },
+        "video": {
+          "acceptance": "At the beginning of the shot, the camera framing shows the base or bottom area of a patch of flowers.",
+          "evidence": "Visual inspection of the initial frames of the video.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R005"
+    },
+    {
+      "requirement": "The camera pushes forward close to the petals after starting at the bottom.",
+      "source": "push forward close to the petals",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly describes a forward push toward the petals.",
+          "evidence": "Text of the prompt."
+        },
+        "process": {
+          "acceptance": "The camera movement plan includes a forward push-in to the petals.",
+          "evidence": "Camera movement plan or storyboard."
+        },
+        "video": {
+          "acceptance": "Following the start position, the camera moves forward in space until it is positioned closely to the flower petals.",
+          "evidence": "Visual tracking of the camera's spatial movement toward the petals in the early-to-middle portion of the video.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R006"
+    },
+    {
+      "requirement": "The camera passes a bee during its movement through the flowers.",
+      "source": "pass a bee",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly includes passing a bee.",
+          "evidence": "Text of the prompt."
+        },
+        "process": {
+          "acceptance": "The storyboard or shot plan includes a bee in the camera path.",
+          "evidence": "Storyboard or shot plan."
+        },
+        "video": {
+          "acceptance": "A bee is visibly present in the frame and the camera moves past it during the traversal through the flowers.",
+          "evidence": "Visual identification of a bee in the frames and observation of the camera moving beyond its position.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R007"
+    },
+    {
+      "requirement": "The camera comes out above the flowers by the end of the shot.",
+      "source": "come out above the flowers",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly describes ending above the flowers.",
+          "evidence": "Text of the prompt."
+        },
+        "process": {
+          "acceptance": "The storyboard or shot plan indicates the camera ends above the flowers.",
+          "evidence": "Storyboard or shot plan."
+        },
+        "video": {
+          "acceptance": "By the end of the 10-second shot, the camera has moved to a position situated above the flower patch, looking down or showing the tops of the flowers from above.",
+          "evidence": "Visual inspection of the final frames confirming the camera is positioned above the flowers.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R008"
+    },
+    {
+      "requirement": "The camera movement follows the specified order: start at bottom, push forward to petals, pass bee, end above flowers.",
+      "source": "Start at the bottom of a patch of flowers, push forward close to the petals, pass a bee, and come out above the flowers",
+      "stages": {
+        "video": {
+          "acceptance": "The visual progression strictly follows the order: bottom of flowers -> forward to petals -> passing bee -> above flowers, maintaining spatial and temporal continuity.",
+          "evidence": "Visual review of the entire 10-second sequence to confirm the ordered progression of spatial positions and events.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R009"
+    },
+    {
+      "requirement": "No separate slow-motion dandelion shot is included in the video.",
+      "source": "Skip the separate slow-motion dandelion shot.",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt does not mention or request a separate slow-motion dandelion shot.",
+          "evidence": "Text of the prompt, noting absence of such request."
+        },
+        "process": {
+          "acceptance": "The process does not plan or generate a separate slow-motion dandelion shot.",
+          "evidence": "Shot list or generation log showing no such shot."
+        },
+        "video": {
+          "acceptance": "The video does not contain any distinct cutaway or separate shot featuring a dandelion in slow motion.",
+          "evidence": "Visual inspection of the entire video confirming the absence of any secondary shot or slow-motion dandelion footage.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R010"
+    }
+  ],
+  "craft_dimensions": {
+    "rendering_quality": [
+      "text_rendering",
+      "material_and_boundary_quality"
+    ],
+    "text_presentation": [
+      "readability_and_occlusion",
+      "text_hierarchy_and_consistency"
+    ],
+    "visual_composition": [
+      "composition",
+      "color"
+    ],
+    "physical_and_motion_quality": [
+      "physical_plausibility",
+      "secondary_motion"
+    ],
+    "cinematography": [
+      "shot_duration_and_information_density",
+      "shot_scale_and_transitions"
+    ],
+    "subject_consistency": [
+      "identity_consistency",
+      "clothing_prop_and_logo_details"
+    ],
+    "artifacts": [
+      "residual_visual_artifacts"
+    ]
+  },
+  "construction_sha256": [],
+  "rubric_sha256": "04da351140ebad473f9356b08cabed0b9ce8374f794a49ce590c3d51e4c8bd7a"
+}

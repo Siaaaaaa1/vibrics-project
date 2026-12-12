@@ -1,0 +1,51 @@
+subset,generator,prompt_source,fulfillment,craft,utility,holistic,human
+annotated_120,Seedance,Direct,87.37,72.26,79.82,57.50,61.47
+annotated_120,Seedance,Structured Skill,80.54,70.92,75.73,50.48,53.51
+annotated_120,Seedance,SCMAPR,83.34,70.77,77.05,51.93,54.37
+annotated_120,Seedance,VPO,76.94,70.63,73.79,46.19,52.94
+annotated_120,Seedance,APE,84.28,71.63,77.96,53.83,59.07
+annotated_120,HappyHorse,Direct,85.66,69.94,77.80,54.96,57.88
+annotated_120,HappyHorse,Structured Skill,82.42,69.37,75.90,50.29,52.48
+annotated_120,HappyHorse,SCMAPR,83.90,69.87,76.89,51.38,54.69
+annotated_120,HappyHorse,VPO,76.56,68.89,72.73,44.67,52.08
+annotated_120,HappyHorse,APE,82.88,68.46,75.67,51.92,54.98
+annotated_120,MiniMax-H3,Direct,70.60,64.83,67.72,37.75,39.97
+annotated_120,MiniMax-H3,Structured Skill,81.20,70.88,76.04,47.46,51.77
+annotated_120,MiniMax-H3,SCMAPR,77.53,69.29,73.41,44.33,51.56
+annotated_120,MiniMax-H3,VPO,68.27,67.34,67.80,38.46,43.90
+annotated_120,MiniMax-H3,APE,78.90,72.08,75.49,46.42,52.95
+annotated_120,Wan 2.7,Direct,74.81,62.26,68.53,44.12,39.65
+annotated_120,Wan 2.7,Structured Skill,81.93,67.80,74.86,50.46,46.35
+annotated_120,Wan 2.7,SCMAPR,81.64,67.26,74.45,47.33,45.67
+annotated_120,Wan 2.7,VPO,72.15,63.95,68.05,41.12,40.44
+annotated_120,Wan 2.7,APE,83.90,69.84,76.87,52.29,52.83
+annotated_120,LTX 2.5,Direct,43.72,55.80,49.76,21.42,14.83
+annotated_120,LTX 2.5,Structured Skill,58.44,56.35,57.40,32.00,23.65
+annotated_120,LTX 2.5,SCMAPR,65.35,58.23,61.79,36.83,32.94
+annotated_120,LTX 2.5,VPO,61.62,63.50,62.56,34.04,31.92
+annotated_120,LTX 2.5,APE,62.33,58.01,60.17,36.54,29.06
+full_240,Seedance,Direct,86.85,72.32,79.59,58.17,
+full_240,Seedance,Structured Skill,79.91,71.00,75.45,50.49,
+full_240,Seedance,SCMAPR,82.84,70.32,76.58,52.25,
+full_240,Seedance,VPO,74.64,69.91,72.27,45.21,
+full_240,Seedance,APE,82.39,70.30,76.34,52.92,
+full_240,HappyHorse,Direct,83.26,69.63,76.45,53.79,
+full_240,HappyHorse,Structured Skill,81.68,69.66,75.67,50.75,
+full_240,HappyHorse,SCMAPR,82.61,70.34,76.47,50.44,
+full_240,HappyHorse,VPO,73.57,69.11,71.34,43.60,
+full_240,HappyHorse,APE,80.91,68.13,74.52,51.12,
+full_240,MiniMax-H3,Direct,68.57,64.39,66.48,37.25,
+full_240,MiniMax-H3,Structured Skill,79.99,70.91,75.45,48.17,
+full_240,MiniMax-H3,SCMAPR,76.79,70.15,73.47,44.52,
+full_240,MiniMax-H3,VPO,67.91,67.45,67.68,38.77,
+full_240,MiniMax-H3,APE,77.81,71.41,74.61,46.58,
+full_240,Wan 2.7,Direct,73.96,62.69,68.33,42.85,
+full_240,Wan 2.7,Structured Skill,81.99,68.53,75.26,51.60,
+full_240,Wan 2.7,SCMAPR,80.01,67.78,73.89,46.38,
+full_240,Wan 2.7,VPO,70.45,65.06,67.76,40.73,
+full_240,Wan 2.7,APE,82.10,69.55,75.83,52.35,
+full_240,LTX 2.5,Direct,43.39,56.24,49.81,21.10,
+full_240,LTX 2.5,Structured Skill,57.38,55.99,56.68,32.06,
+full_240,LTX 2.5,SCMAPR,64.11,59.06,61.59,35.77,
+full_240,LTX 2.5,VPO,59.59,62.24,60.91,33.23,
+full_240,LTX 2.5,APE,61.31,56.28,58.80,35.83,

@@ -1,0 +1,108 @@
+{
+  "task_id": "q_ad_008",
+  "request": "Make a high-energy 15-second Nike sports ad in 16:9 landscape that captures the “JustDoIt” spirit. Show the whole run from the starting line to the finish, with slow-motion shots of sweat flying, a strong beat, and warm, high-contrast colors. Freeze on the athlete's determined eyes as they cross the finish line and show the Nike Swoosh.",
+  "request_source": "English translation",
+  "references": [],
+  "candidates": [
+    {
+      "id": "initial",
+      "video": "../docs/media/initial.mp4",
+      "sha256": "ff332eb3f4143bc5b5b5e2251d55fcbf8588a94f60cd477c71265ea2f7c23c19",
+      "prompt": "A 15-second Nike sports commercial on an outdoor red track at golden hour. Use high contrast, a driving beat, ambient sound and a sprinter in black with orange spikes. 0–1 s: close-up at the start line. 1–2.5 s: side view of the explosive start. 2.5–5.5 s: follow a bead of sweat in slow motion. 5.5–8 s: low frontal view of the final sprint. 8–15 s: freeze as his chest crosses the white finish tape, push in to his determined eyes and fade in the Nike Swoosh at bottom right.",
+      "prompt_source": "Abridged English translation",
+      "generator": {
+        "name": "LTX 2.5",
+        "seed": 28110142,
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "width": 1280,
+          "height": 736,
+          "num_frames": 361,
+          "sigmas": [
+            1.0,
+            0.99375,
+            0.9875,
+            0.98125,
+            0.975,
+            0.909375,
+            0.725,
+            0.421875
+          ],
+          "prompt_enhancement": false
+        },
+        "candidate_seed": 28610142
+      },
+      "original_encoding": {
+        "prompt_tokens": 1792,
+        "max_sequence_length": 1792
+      }
+    },
+    {
+      "id": "free-form",
+      "video": "../docs/media/free-form.mp4",
+      "sha256": "a3833ed9631031098198a17d52ea314ecc12ffe5b150748881658b414b9e8d78",
+      "prompt": "Shoot a 15-second, 16:9 Nike sports commercial in warm, high-contrast light. A sprinter in black and orange spikes on a red track at dusk. Cut from his hands on the starting line to a side view of the start. Track a bead of sweat in slow motion, then follow the sprint with a rising beat. Freeze on the athlete's determination at the finish and show the Nike Swoosh.",
+      "prompt_source": "Abridged English translation",
+      "generator": {
+        "name": "LTX 2.5",
+        "seed": 28610142,
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "width": 1280,
+          "height": 736,
+          "num_frames": 361,
+          "sigmas": [
+            1.0,
+            0.99375,
+            0.9875,
+            0.98125,
+            0.975,
+            0.909375,
+            0.725,
+            0.421875
+          ],
+          "prompt_enhancement": false
+        }
+      },
+      "original_encoding": {
+        "prompt_tokens": 744,
+        "max_sequence_length": 1024
+      }
+    },
+    {
+      "id": "refined",
+      "video": "../docs/media/refined.mp4",
+      "sha256": "c6c7087703eb4ce29058a14d265b09cdd4b73809459d20c705e0586b3f495aa5",
+      "prompt": "Warm golden-hour lighting, high contrast. A male sprinter in black athletic gear and orange shoes on a red track. Energetic, driving beat BGM.\n\n0–3s Low angle shot. The sprinter explodes out of the starting blocks, pushing off hard against the white start line.\n\n3–9s Tracking side shot. The sprinter runs at full speed. Close up on his face as beads of sweat fly off his skin in slow motion, catching the warm light.\n\n9–12s Frontal wide shot. The sprinter approaches and crosses the finish line, chest breaking through the white tape/banner.\n\n12–15.0417s The image freezes instantly at the moment he crosses the line. His face is locked in an expression of fierce determination and gritted teeth. The white Nike swoosh logo fades in at the bottom right corner.",
+      "prompt_source": "Original English generation prompt",
+      "generator": {
+        "name": "LTX 2.5",
+        "seed": 28610142,
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "width": 1280,
+          "height": 736,
+          "num_frames": 361,
+          "sigmas": [
+            1.0,
+            0.99375,
+            0.9875,
+            0.98125,
+            0.975,
+            0.909375,
+            0.725,
+            0.421875
+          ],
+          "prompt_enhancement": false
+        }
+      },
+      "original_encoding": {
+        "prompt_tokens": 179,
+        "max_sequence_length": 1024
+      }
+    }
+  ]
+}

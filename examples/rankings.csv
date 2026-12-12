@@ -1,0 +1,11 @@
+set_id,expert,method,rank
+demo,A,Resample,5
+demo,A,Free-form,4
+demo,A,VQQA,3
+demo,A,VISTA,1
+demo,A,Vibrics-Refine,1
+demo,B,Resample,5
+demo,B,Free-form,2
+demo,B,VQQA,3
+demo,B,VISTA,4
+demo,B,Vibrics-Refine,1

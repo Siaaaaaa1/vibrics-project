@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use Vibrics, please cite the paper."
+title: "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines"
+type: software
+license: Apache-2.0
+authors:
+  - {family-names: Gao, given-names: Haowen}
+  - {family-names: Chen, given-names: Haoran}
+  - {family-names: Xie, given-names: Yuexiang}
+  - {family-names: Wang, given-names: Can}
+  - {family-names: Guo, given-names: Shasha}
+  - {family-names: Pang, given-names: Liang}
+  - {family-names: Lin, given-names: Xuanrui}
+  - {family-names: Liu, given-names: Zhaoyang}
+  - {family-names: Li, given-names: Yaliang}
+  - {family-names: Shen, given-names: Huawei}
+  - {family-names: Cheng, given-names: Xueqi}
+preferred-citation:
+  type: unpublished
+  title: "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines"
+  authors:
+    - {family-names: Gao, given-names: Haowen}
+    - {family-names: Chen, given-names: Haoran}
+    - {family-names: Xie, given-names: Yuexiang}
+    - {family-names: Wang, given-names: Can}
+    - {family-names: Guo, given-names: Shasha}
+    - {family-names: Pang, given-names: Liang}
+    - {family-names: Lin, given-names: Xuanrui}
+    - {family-names: Liu, given-names: Zhaoyang}
+    - {family-names: Li, given-names: Yaliang}
+    - {family-names: Shen, given-names: Huawei}
+    - {family-names: Cheng, given-names: Xueqi}
+  year: 2026
+  notes: "arXiv:2612.12662 [cs.CV]"
+  url: "https://arxiv.org/abs/2612.12662"

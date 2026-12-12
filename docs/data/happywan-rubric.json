@@ -1,0 +1,302 @@
+{
+  "task_id": "q_traj_005",
+  "source": {
+    "request": "Make a 10-second continuous aerial shot through a Southeast Asian-style floating market in 16:9 at 720p. Enter low over the water from the left and glide between the sides of the boats and the fruit stalls. Show the ripples as the camera passes under the bridge, with fruit stalls and waving vendors on wooden boats on both sides. Rise at the end to reveal the whole market.",
+    "references": []
+  },
+  "criteria": [
+    {
+      "requirement": "The video duration is exactly 10 seconds.",
+      "source": "request: 'Make a 10-second continuous aerial shot'",
+      "stages": {
+        "video": {
+          "acceptance": "The clip lasts exactly 10 seconds.",
+          "evidence": "Stream metadata duration field.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "duration_s",
+            "operator": "eq",
+            "value": 10
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R001"
+    },
+    {
+      "requirement": "The video aspect ratio is 16:9.",
+      "source": "request: 'in 16:9'",
+      "stages": {
+        "video": {
+          "acceptance": "The frame aspect ratio (width divided by height) equals 1.7778.",
+          "evidence": "Stream metadata width and height fields.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "aspect_ratio",
+            "operator": "eq",
+            "value": 1.7778
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R002"
+    },
+    {
+      "requirement": "The video resolution height is 720 pixels.",
+      "source": "request: 'at 720p'",
+      "stages": {
+        "video": {
+          "acceptance": "The frame height is 720 pixels.",
+          "evidence": "Stream metadata height field.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "height",
+            "operator": "eq",
+            "value": 720
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R003"
+    },
+    {
+      "requirement": "The video resolution width is 1280 pixels.",
+      "source": "request: 'in 16:9 at 720p'",
+      "stages": {
+        "video": {
+          "acceptance": "The frame width is 1280 pixels, consistent with 720p at 16:9.",
+          "evidence": "Stream metadata width field.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "width",
+            "operator": "eq",
+            "value": 1280
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R004"
+    },
+    {
+      "requirement": "The shot is a single continuous take without cuts or edits.",
+      "source": "request: 'continuous aerial shot'",
+      "stages": {
+        "video": {
+          "acceptance": "No cuts, transitions, or edits are visible throughout the entire 10-second clip.",
+          "evidence": "Visual inspection of all frames from start to end for scene changes or transition effects.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Can continuity be verified without frame-level inspection?"
+      ],
+      "id": "R005"
+    },
+    {
+      "requirement": "The camera perspective is an aerial shot.",
+      "source": "request: 'aerial shot'",
+      "stages": {
+        "video": {
+          "acceptance": "The viewpoint is elevated above water level and moves through the air, consistent with an aerial perspective.",
+          "evidence": "Visual inspection of camera height and angle relative to the water surface, boats, and stalls.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R006"
+    },
+    {
+      "requirement": "The environment depicts a Southeast Asian-style floating market.",
+      "source": "request: 'Southeast Asian-style floating market'",
+      "stages": {
+        "video": {
+          "acceptance": "The scene contains visual elements characteristic of a Southeast Asian floating market, including wooden boats, tropical fruits, and culturally appropriate architecture or attire.",
+          "evidence": "Visual inspection of set design, props, costumes, and environmental details.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R007"
+    },
+    {
+      "requirement": "The camera enters low over the water.",
+      "source": "request: 'Enter low over the water'",
+      "stages": {
+        "video": {
+          "acceptance": "At the beginning of the clip, the camera altitude is positioned close to the water surface.",
+          "evidence": "Visual inspection of the first frames showing proximity to the water line.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R008"
+    },
+    {
+      "requirement": "The camera enters from the left side.",
+      "source": "request: 'from the left'",
+      "stages": {
+        "video": {
+          "acceptance": "The initial camera movement originates from the left edge of the frame moving rightward or inward.",
+          "evidence": "Visual inspection of the starting position and motion vector in the first frames.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R009"
+    },
+    {
+      "requirement": "The camera glides between the sides of the boats and the fruit stalls.",
+      "source": "request: 'glide between the sides of the boats and the fruit stalls'",
+      "stages": {
+        "video": {
+          "acceptance": "During the middle portion of the shot, the camera moves forward passing between boats and fruit stalls positioned on either side.",
+          "evidence": "Visual inspection of the mid-sequence frames showing lateral clearance with boats and stalls on both sides.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R010"
+    },
+    {
+      "requirement": "The camera passes under a bridge.",
+      "source": "request: 'as the camera passes under the bridge'",
+      "stages": {
+        "video": {
+          "acceptance": "A bridge structure is present and the camera trajectory goes underneath it during the shot.",
+          "evidence": "Visual inspection showing the bridge overhead as the camera advances.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R011"
+    },
+    {
+      "requirement": "Water ripples are visible as the camera passes under the bridge.",
+      "source": "request: 'Show the ripples as the camera passes under the bridge'",
+      "stages": {
+        "video": {
+          "acceptance": "While the camera is under or immediately passing under the bridge, water ripples are clearly visible in the frame.",
+          "evidence": "Visual inspection of water surface ripples in frames concurrent with the bridge pass.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Are ripples distinct from general water motion or reflections?"
+      ],
+      "id": "R012"
+    },
+    {
+      "requirement": "Fruit stalls are visible on both sides of the camera path.",
+      "source": "request: 'fruit stalls ... on both sides'",
+      "stages": {
+        "video": {
+          "acceptance": "Fruit stalls appear on the left and right sides of the frame simultaneously during the glide sequence.",
+          "evidence": "Visual inspection of the mid-portion frames for bilateral placement of fruit stalls.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R013"
+    },
+    {
+      "requirement": "Vendors are waving.",
+      "source": "request: 'waving vendors'",
+      "stages": {
+        "video": {
+          "acceptance": "Human figures identified as vendors perform a waving gesture with their hands or arms during the shot.",
+          "evidence": "Visual inspection of vendor characters for waving animation or action.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Does waving need to be continuous or can it be a single gesture?"
+      ],
+      "id": "R014"
+    },
+    {
+      "requirement": "Vendors are located on wooden boats.",
+      "source": "request: 'vendors on wooden boats'",
+      "stages": {
+        "video": {
+          "acceptance": "The vendors are positioned standing or sitting on boats made of wood.",
+          "evidence": "Visual inspection of the boats' material texture and vendor placement.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R015"
+    },
+    {
+      "requirement": "The wooden boats with vendors are on both sides of the camera path.",
+      "source": "request: 'wooden boats on both sides'",
+      "stages": {
+        "video": {
+          "acceptance": "Wooden boats carrying vendors are visible on the left and right sides of the frame during the relevant sequence.",
+          "evidence": "Visual inspection of the bilateral arrangement of boats relative to the camera centerline.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R016"
+    },
+    {
+      "requirement": "The camera rises at the end of the shot.",
+      "source": "request: 'Rise at the end'",
+      "stages": {
+        "video": {
+          "acceptance": "In the final portion of the 10-second clip, the camera altitude increases vertically.",
+          "evidence": "Visual inspection of the last few seconds showing upward camera movement and changing horizon line.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R017"
+    },
+    {
+      "requirement": "The rising camera reveals the whole market.",
+      "source": "request: 'to reveal the whole market'",
+      "stages": {
+        "video": {
+          "acceptance": "As a causal result of the camera rising at the end, the full spatial extent of the floating market becomes visible in the frame as a wide establishing view.",
+          "evidence": "Visual inspection of the final frames showing a wide overview encompassing the entire market layout.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What constitutes 'the whole market' in terms of spatial extent?"
+      ],
+      "id": "R018"
+    }
+  ],
+  "craft_dimensions": {
+    "rendering_quality": [
+      "text_rendering",
+      "material_and_boundary_quality"
+    ],
+    "text_presentation": [
+      "readability_and_occlusion",
+      "text_hierarchy_and_consistency"
+    ],
+    "visual_composition": [
+      "composition",
+      "color"
+    ],
+    "physical_and_motion_quality": [
+      "physical_plausibility",
+      "secondary_motion"
+    ],
+    "cinematography": [
+      "shot_duration_and_information_density",
+      "shot_scale_and_transitions"
+    ],
+    "subject_consistency": [
+      "identity_consistency",
+      "clothing_prop_and_logo_details"
+    ],
+    "artifacts": [
+      "residual_visual_artifacts"
+    ]
+  },
+  "construction_sha256": [],
+  "rubric_sha256": "12368183da07f50df1cac436f52ed39252e4bdf8b42b0fd6239081c8a19f57d3"
+}

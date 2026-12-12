@@ -1,0 +1,243 @@
+{
+  "task_id": "q_know_036",
+  "source": {
+    "request": "Make a 15-second cyber-style space explainer in 16:9 at 720p. Use cool cyan neon on a deep-space black background. Show only three scenes: a rocket lifting off with a trail of flame, a satellite with solar panels orbiting the blue Earth, and a space station truss gliding past in orbit.",
+    "references": []
+  },
+  "criteria": [
+    {
+      "requirement": "The video duration is exactly 15 seconds.",
+      "source": "Make a 15-second cyber-style space explainer",
+      "stages": {
+        "video": {
+          "acceptance": "The clip lasts exactly 15 seconds.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "duration_s",
+            "operator": "eq",
+            "value": 15
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R001"
+    },
+    {
+      "requirement": "The video aspect ratio is 16:9.",
+      "source": "in 16:9",
+      "stages": {
+        "video": {
+          "acceptance": "The video has an aspect ratio of 16:9 (width divided by height equals approximately 1.778).",
+          "evidence": "Stream metadata showing width and height; aspect ratio calculated as width/height.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "aspect_ratio",
+            "operator": "eq",
+            "value": 1.778
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R002"
+    },
+    {
+      "requirement": "The video vertical resolution is 720 pixels (720p).",
+      "source": "at 720p",
+      "stages": {
+        "video": {
+          "acceptance": "The video frame height is exactly 720 pixels.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "height",
+            "operator": "eq",
+            "value": 720
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R003"
+    },
+    {
+      "requirement": "The video horizontal resolution is 1280 pixels, consistent with 720p at 16:9.",
+      "source": "at 720p; in 16:9",
+      "stages": {
+        "video": {
+          "acceptance": "The video frame width is exactly 1280 pixels.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "width",
+            "operator": "eq",
+            "value": 1280
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R004"
+    },
+    {
+      "requirement": "The visual style is cyber-style.",
+      "source": "cyber-style space explainer",
+      "stages": {
+        "video": {
+          "acceptance": "The visual design exhibits a cyber aesthetic, such as futuristic, high-tech, or neon-infused graphical elements.",
+          "evidence": "Visual inspection of frames for cyber-style design cues.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R005"
+    },
+    {
+      "requirement": "The content functions as a space explainer.",
+      "source": "space explainer",
+      "stages": {
+        "video": {
+          "acceptance": "The video presents space-related subject matter in an explanatory manner.",
+          "evidence": "Visual and audio review confirming the topic is space and presented to explain or inform.",
+          "channel": "audiovisual"
+        }
+      },
+      "challenges": [],
+      "id": "R006"
+    },
+    {
+      "requirement": "Cyan neon coloring is used for visual elements.",
+      "source": "Use cool cyan neon",
+      "stages": {
+        "video": {
+          "acceptance": "Key visual elements are rendered in cool cyan neon colors.",
+          "evidence": "Frame sampling showing cyan neon hues applied to graphical subjects.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R007"
+    },
+    {
+      "requirement": "The background color is deep-space black.",
+      "source": "on a deep-space black background",
+      "stages": {
+        "video": {
+          "acceptance": "The background behind the main subjects is solid deep-space black.",
+          "evidence": "Frame sampling showing black background areas without other dominant colors.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R008"
+    },
+    {
+      "requirement": "The video contains only three scenes.",
+      "source": "Show only three scenes",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly describes three distinct scenes.",
+          "evidence": "Prompt text enumerates three scenes."
+        },
+        "video": {
+          "acceptance": "Visual inspection identifies exactly three distinct scene segments, with no additional scenes.",
+          "evidence": "Frame-by-frame analysis or scene detection; manual review of video.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "How are scene boundaries defined? (e.g., hard cuts, transitions, thematic shifts)"
+      ],
+      "id": "R009"
+    },
+    {
+      "requirement": "One scene depicts a rocket lifting off with a trail of flame.",
+      "source": "a rocket lifting off with a trail of flame",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly requests a rocket lifting off with a trail of flame.",
+          "evidence": "Prompt text includes 'rocket lifting off with a trail of flame'."
+        },
+        "video": {
+          "acceptance": "Frames in the scene show a rocket ascending and a visible flame trail beneath or behind it.",
+          "evidence": "Visual inspection of frames from the rocket scene.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What is the required duration or prominence of the flame trail?",
+        "Does the rocket need to be the central focus?"
+      ],
+      "id": "R010"
+    },
+    {
+      "requirement": "One scene depicts a satellite with solar panels orbiting the blue Earth.",
+      "source": "a satellite with solar panels orbiting the blue Earth",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly requests a satellite with solar panels orbiting the blue Earth.",
+          "evidence": "Prompt text includes 'satellite with solar panels orbiting the blue Earth'."
+        },
+        "video": {
+          "acceptance": "Frames in the scene show a satellite with visible solar panels in orbit around a blue Earth.",
+          "evidence": "Visual inspection of frames from the satellite scene.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Must the Earth appear blue in all frames of this scene?",
+        "Must the satellite's orbital motion be depicted?"
+      ],
+      "id": "R011"
+    },
+    {
+      "requirement": "One scene depicts a space station truss gliding past in orbit.",
+      "source": "a space station truss gliding past in orbit",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt explicitly requests a space station truss gliding past in orbit.",
+          "evidence": "Prompt text includes 'space station truss gliding past in orbit'."
+        },
+        "video": {
+          "acceptance": "Frames in the scene show a space station truss structure moving past in an orbital context.",
+          "evidence": "Visual inspection of frames from the space station truss scene.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What defines 'gliding past'? (e.g., lateral motion, camera movement)",
+        "Must the Earth or space background be visible to indicate orbit?"
+      ],
+      "id": "R012"
+    }
+  ],
+  "craft_dimensions": {
+    "rendering_quality": [
+      "text_rendering",
+      "material_and_boundary_quality"
+    ],
+    "text_presentation": [
+      "readability_and_occlusion",
+      "text_hierarchy_and_consistency"
+    ],
+    "visual_composition": [
+      "composition",
+      "color"
+    ],
+    "physical_and_motion_quality": [
+      "physical_plausibility",
+      "secondary_motion"
+    ],
+    "cinematography": [
+      "shot_duration_and_information_density",
+      "shot_scale_and_transitions"
+    ],
+    "subject_consistency": [
+      "identity_consistency",
+      "clothing_prop_and_logo_details"
+    ],
+    "artifacts": [
+      "residual_visual_artifacts"
+    ]
+  },
+  "construction_sha256": [],
+  "rubric_sha256": "66774fdffb2c2a9b7e4fb124fa6ba6375a9eeb58abd5b2f85094848f4df77a12"
+}

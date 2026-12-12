@@ -1,0 +1,206 @@
+{
+  "task_id": "q_traj_025",
+  "source": {
+    "request": "Make a 10-second overhead waterfall video in 16:9 at 720p. Shoot straight down from above the falls and overlay flow rate, vertical drop, and water pressure like an engineering monitoring display.",
+    "references": []
+  },
+  "criteria": [
+    {
+      "requirement": "The video duration is exactly 10 seconds.",
+      "source": "Make a 10-second overhead waterfall video",
+      "stages": {
+        "video": {
+          "acceptance": "The clip lasts exactly ten seconds.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "duration_s",
+            "operator": "eq",
+            "value": 10
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R001"
+    },
+    {
+      "requirement": "The video aspect ratio is 16:9.",
+      "source": "in 16:9",
+      "stages": {
+        "video": {
+          "acceptance": "The aspect ratio (width divided by height) equals 1.7778.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "aspect_ratio",
+            "operator": "eq",
+            "value": 1.7778
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R002"
+    },
+    {
+      "requirement": "The video resolution is 720p, meaning the height is 720 pixels.",
+      "source": "at 720p",
+      "stages": {
+        "video": {
+          "acceptance": "The frame height is exactly 720 pixels.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "height",
+            "operator": "eq",
+            "value": 720
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R003"
+    },
+    {
+      "requirement": "The video width is 1280 pixels, consistent with 16:9 720p.",
+      "source": "at 720p [16:9 720p implies width 1280]",
+      "stages": {
+        "video": {
+          "acceptance": "The frame width is exactly 1280 pixels.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "width",
+            "operator": "eq",
+            "value": 1280
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R004"
+    },
+    {
+      "requirement": "The video depicts a waterfall.",
+      "source": "waterfall video",
+      "stages": {
+        "video": {
+          "acceptance": "A waterfall is visible in the video frames.",
+          "evidence": "Visual inspection of video content.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R005"
+    },
+    {
+      "requirement": "The camera perspective is directly overhead, shooting straight down from above the falls.",
+      "source": "Shoot straight down from above the falls",
+      "stages": {
+        "video": {
+          "acceptance": "The camera angle is top-down, looking vertically downward at the waterfall throughout the clip; the water flow is seen from above, not from the side or at an angle.",
+          "evidence": "Visual inspection of camera angle and perspective in the frames.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Is the camera perfectly vertical (nadir) or does it have a slight tilt?",
+        "Is slight camera drift acceptable or must it remain perfectly static?",
+        "What visual cues definitively indicate a top-down rather than a high-angle perspective?"
+      ],
+      "id": "R006"
+    },
+    {
+      "requirement": "Flow rate data is overlaid on the video.",
+      "source": "overlay flow rate",
+      "stages": {
+        "video": {
+          "acceptance": "A text or graphic element labeled 'flow rate' (or clearly representing flow rate) with a numeric value and unit is visibly overlaid on the video frames.",
+          "evidence": "Visual inspection of overlay text/graphics containing 'flow rate' and a value.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What specific units or values should the flow rate display?",
+        "Is the flow rate value static or dynamic over the 10 seconds?"
+      ],
+      "id": "R007"
+    },
+    {
+      "requirement": "Vertical drop data is overlaid on the video.",
+      "source": "vertical drop",
+      "stages": {
+        "video": {
+          "acceptance": "A text or graphic element labeled 'vertical drop' (or clearly representing vertical drop) with a numeric value and unit is visibly overlaid on the video frames.",
+          "evidence": "Visual inspection of overlay text/graphics containing 'vertical drop' and a value.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What specific units or values should the vertical drop display?",
+        "Is the vertical drop value static or dynamic over the 10 seconds?"
+      ],
+      "id": "R008"
+    },
+    {
+      "requirement": "Water pressure data is overlaid on the video.",
+      "source": "water pressure",
+      "stages": {
+        "video": {
+          "acceptance": "A text or graphic element labeled 'water pressure' (or clearly representing water pressure) with a numeric value and unit is visibly overlaid on the video frames.",
+          "evidence": "Visual inspection of overlay text/graphics containing 'water pressure' and a value.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What specific units or values should the water pressure display?",
+        "Is the water pressure value static or dynamic over the 10 seconds?"
+      ],
+      "id": "R009"
+    },
+    {
+      "requirement": "The overlays visually resemble an engineering monitoring display.",
+      "source": "like an engineering monitoring display",
+      "stages": {
+        "video": {
+          "acceptance": "The overlay elements use a technical aesthetic (e.g., monospaced or digital font, graph/panel layout, technical labels, grid lines, gauges, or HUD-like elements) that visually reads as an engineering or instrumentation display, and the style is consistent across all three metrics.",
+          "evidence": "Visual inspection of overlay typography, layout, and graphical style.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What specific design language defines 'engineering monitoring display' for this context?",
+        "Are the overlays consistently styled across all three metrics?"
+      ],
+      "id": "R010"
+    }
+  ],
+  "craft_dimensions": {
+    "rendering_quality": [
+      "text_rendering",
+      "material_and_boundary_quality"
+    ],
+    "text_presentation": [
+      "readability_and_occlusion",
+      "text_hierarchy_and_consistency"
+    ],
+    "visual_composition": [
+      "composition",
+      "color"
+    ],
+    "physical_and_motion_quality": [
+      "physical_plausibility",
+      "secondary_motion"
+    ],
+    "cinematography": [
+      "shot_duration_and_information_density",
+      "shot_scale_and_transitions"
+    ],
+    "subject_consistency": [
+      "identity_consistency",
+      "clothing_prop_and_logo_details"
+    ],
+    "artifacts": [
+      "residual_visual_artifacts"
+    ]
+  },
+  "construction_sha256": [],
+  "rubric_sha256": "16c7ea104658ea48f76a95275a8ef054677c81c8658c29b92ec423c1303b73be"
+}

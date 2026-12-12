@@ -1,0 +1,23 @@
+Vibrics
+Copyright 2026 the Vibrics authors and contributors
+
+The Apache License, Version 2.0, applies to the original Vibrics software
+implementation, scripts, tests and software documentation, including the
+project site's original HTML, CSS and JavaScript. See LICENSE.
+
+The Vibrics-Bench dataset is separately licensed as described in
+DATASET_LICENSE.md; it is not covered by the software license.
+The preprint, paper figures, transcribed research results, third-party
+models, reference materials and generated media are not relicensed under
+the Apache License merely by being included or referenced in this repository.
+Their applicable rights and terms remain in effect.
+
+The three generated sports clips illustrate Figure 11 of the paper.
+The floating market videos include three archived LTX 2.5 clips and two
+supplementary HappyWan clips. Ten further HappyWan clips illustrate
+five requests in the full project gallery. The examples are for research
+evaluation.
+Brand names and marks in the examples belong to their respective owners.
+
+The website uses DM Sans and IBM Plex Mono under the SIL Open Font License
+1.1. See docs/fonts/dm-sans-LICENSE.txt and docs/fonts/plex-mono-LICENSE.txt.

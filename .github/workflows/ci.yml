@@ -1,0 +1,27 @@
+name: Protocol checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m examples.offline_demo --out runs/ci_offline
+      - run: python -m tools.alignment examples/paired_scores.csv
+      - run: python -m tools.build_site_data --check
+      - run: python -m examples.sprint
+      - run: python -m examples.market
+      - run: python -m examples.gallery
+      - run: python -m tools.build_zh --check
+      - run: python -m tools.refinement_ranks examples/rankings.csv
+      - run: python -m tools.build_download --check

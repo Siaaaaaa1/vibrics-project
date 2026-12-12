@@ -1,0 +1,26 @@
+{
+  "task_id": "q_traj_005",
+  "request": "Make a 10-second continuous aerial shot through a Southeast Asian-style floating market in 16:9 at 720p. Enter low over the water from the left and glide between the sides of the boats and the fruit stalls. Show the ripples as the camera passes under the bridge, with fruit stalls and waving vendors on wooden boats on both sides. Rise at the end to reveal the whole market.",
+  "prompt_source": "APE",
+  "generator": "LTX 2.5",
+  "duration_s": 10,
+  "featured_time_s": 9.4,
+  "source": "Vibrics refinement experiment",
+  "clips": [
+    {
+      "method": "Initial",
+      "video": "../media/market/initial.mp4",
+      "sha256": "72fc0cd2b2ca0962afa9111256d1f72d8a71cfebb2fb705a1f9bb7c7ddf503f6"
+    },
+    {
+      "method": "Free-form",
+      "video": "../media/market/free-form.mp4",
+      "sha256": "6846ff07ded1ba82c79e5f16186688f8b149b0d31376465488d6000c75bdefde"
+    },
+    {
+      "method": "Vibrics-Refine",
+      "video": "../media/market/refined.mp4",
+      "sha256": "173046893c7bb6746fc2e1703c658a60ff951470876ea8d7ff6bcfef3401d598"
+    }
+  ]
+}

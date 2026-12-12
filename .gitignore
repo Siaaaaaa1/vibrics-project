@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+runs/
+examples/demo.mp4
+examples/static.mp4
+.pytest_cache/
+.DS_Store
+/Vibrics.html
+/Vibrics-zh.html

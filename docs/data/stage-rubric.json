@@ -1,0 +1,330 @@
+{
+  "task_id": "q_dance_008",
+  "source": {
+    "request": "Make a 15-second contemporary dance video in 16:9 at 720p. On an empty stage, the dancer improvises from a curled-up position to an extended pose. Let the light and shadow follow the body's rhythm and move from dark to bright. Use low cello music to take the mood from tension to release. Film from above to trace the dancer's path. Freeze on the extended pose at the end as the lighting draws in.",
+    "references": []
+  },
+  "criteria": [
+    {
+      "requirement": "The video duration is exactly 15 seconds.",
+      "source": "Make a 15-second contemporary dance video",
+      "stages": {
+        "video": {
+          "acceptance": "The clip lasts exactly 15 seconds.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "duration_s",
+            "operator": "eq",
+            "value": 15
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R001"
+    },
+    {
+      "requirement": "The video aspect ratio is 16:9.",
+      "source": "in 16:9",
+      "stages": {
+        "video": {
+          "acceptance": "The video has an aspect ratio of approximately 1.7778 (16:9).",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "aspect_ratio",
+            "operator": "eq",
+            "value": 1.7777777777777777
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R002"
+    },
+    {
+      "requirement": "The video resolution is 720p (height of 720 pixels).",
+      "source": "at 720p",
+      "stages": {
+        "video": {
+          "acceptance": "The video height is 720 pixels.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "height",
+            "operator": "eq",
+            "value": 720
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R003"
+    },
+    {
+      "requirement": "The video contains an audio track.",
+      "source": "Use low cello music to take the mood from tension to release.",
+      "stages": {
+        "video": {
+          "acceptance": "The video has an audio stream.",
+          "evidence": "Presence of audio track in container metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "has_audio",
+            "operator": "eq",
+            "value": true
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R004"
+    },
+    {
+      "requirement": "The setting is an empty stage with no props, scenery, or other people visible.",
+      "source": "On an empty stage",
+      "stages": {
+        "video": {
+          "acceptance": "The background shows only an empty stage floor and space without any set pieces, props, or additional performers throughout the video.",
+          "evidence": "Visual inspection of all frames for absence of props, scenery, and other people.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What qualifies as 'empty' if minor stage fixtures like curtains are visible?"
+      ],
+      "id": "R005"
+    },
+    {
+      "requirement": "The dance style performed is contemporary dance.",
+      "source": "contemporary dance video",
+      "stages": {
+        "video": {
+          "acceptance": "The dancer's movement vocabulary exhibits characteristics of contemporary dance technique such as fluid transitions, grounded weight, expressive use of the torso, and non-classical forms.",
+          "evidence": "Visual analysis of movement quality across the clip.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "How strictly is 'contemporary' defined versus other modern or lyrical styles?",
+        "Is the style consistently contemporary from start to finish?"
+      ],
+      "id": "R006"
+    },
+    {
+      "requirement": "There is exactly one dancer visible in the video.",
+      "source": "the dancer improvises",
+      "stages": {
+        "video": {
+          "acceptance": "A single human performer is visible executing the dance throughout the entire clip.",
+          "evidence": "Visual inspection of frames from start to end to confirm only one performer.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R007"
+    },
+    {
+      "requirement": "The dancer begins the performance in a curled-up position on the stage.",
+      "source": "from a curled-up position",
+      "stages": {
+        "video": {
+          "acceptance": "In the opening frames, the dancer's body is compacted into a tight, curled shape on the stage floor (e.g., fetal, tucked, with limbs close to the torso).",
+          "evidence": "Visual inspection of the first few seconds of the video.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What exact body configuration counts as 'curled-up'?"
+      ],
+      "id": "R008"
+    },
+    {
+      "requirement": "The dancer ends the performance in an extended pose.",
+      "source": "to an extended pose",
+      "stages": {
+        "video": {
+          "acceptance": "In the final frames, the dancer's limbs and torso are fully stretched outward into an open, extended shape (e.g., limbs stretched outward, torso elongated, maximum reach).",
+          "evidence": "Visual inspection of the last few seconds of the video.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What qualifies as an 'extended pose'?"
+      ],
+      "id": "R009"
+    },
+    {
+      "requirement": "The dancer improvises movement transitioning continuously from the curled-up position to the extended pose.",
+      "source": "the dancer improvises from a curled-up position to an extended pose",
+      "stages": {
+        "video": {
+          "acceptance": "The dancer performs a continuous, non-repetitive, and seemingly spontaneous sequence of movements that organically unfolds the body from the initial curled shape to the final extended pose, without appearing as a fixed choreographic routine.",
+          "evidence": "Visual tracking of the dancer's body configuration over time, noting variability and lack of repetition.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "How can 'improvisation' be distinguished visually from choreography in a short video?",
+        "Is there a clear progression from curled to extended?"
+      ],
+      "id": "R010"
+    },
+    {
+      "requirement": "The lighting and shadows dynamically change in sync with the rhythm of the dancer's body movements.",
+      "source": "Let the light and shadow follow the body's rhythm",
+      "stages": {
+        "video": {
+          "acceptance": "Shifts in illumination intensity, direction, or shadow patterns correspond temporally to the dancer's accelerations, decelerations, or changes in movement dynamics.",
+          "evidence": "Side-by-side temporal comparison of lighting changes and movement dynamics across the clip.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "How precisely must the synchronization between light and movement be measured?",
+        "What counts as 'following the rhythm'?"
+      ],
+      "id": "R011"
+    },
+    {
+      "requirement": "The overall lighting transitions progressively from dark to bright over the course of the video.",
+      "source": "move from dark to bright",
+      "stages": {
+        "video": {
+          "acceptance": "The scene's overall luminance is visibly lower at the beginning and increases steadily until it reaches its brightest state near the end.",
+          "evidence": "Luminance histogram analysis comparing early frames to late frames.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Is the change gradual and monotonic?",
+        "How dark is the beginning and how bright is the end?"
+      ],
+      "id": "R012"
+    },
+    {
+      "requirement": "Low-pitched cello music is present in the audio track.",
+      "source": "Use low cello music",
+      "stages": {
+        "video": {
+          "acceptance": "The audio track contains instrumental music dominated by the low-frequency register of a cello, with no prominent higher-pitched instruments or vocals.",
+          "evidence": "Audio spectral analysis identifying fundamental frequencies characteristic of the cello's lower range.",
+          "channel": "audio"
+        }
+      },
+      "challenges": [
+        "Is the cello sound clearly identifiable?",
+        "Is the register low throughout?"
+      ],
+      "id": "R013"
+    },
+    {
+      "requirement": "The cello music progresses emotionally and sonically from tension to release over the 15 seconds.",
+      "source": "to take the mood from tension to release",
+      "stages": {
+        "video": {
+          "acceptance": "The cello music begins with dissonant, tight, or unresolved phrasing indicative of tension and evolves into consonant, resolved, or relaxed phrasing indicative of release by the end.",
+          "evidence": "Audio waveform and harmonic analysis showing progression from dissonance/tightness to consonance/resolution.",
+          "channel": "audio"
+        }
+      },
+      "challenges": [
+        "How is musical 'tension' vs 'release' objectively quantified?",
+        "What musical elements convey tension and release?",
+        "Is the transition perceptible?"
+      ],
+      "id": "R014"
+    },
+    {
+      "requirement": "The camera angle is positioned above the dancer, looking downward.",
+      "source": "Film from above",
+      "stages": {
+        "video": {
+          "acceptance": "The camera perspective is elevated relative to the stage, pointing downward so the dancer is seen primarily from a top-down or high-angle view throughout the video.",
+          "evidence": "Visual assessment of the camera angle relative to the stage plane in the frames.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Is a strict bird's-eye view required, or is a high angle sufficient?"
+      ],
+      "id": "R015"
+    },
+    {
+      "requirement": "The overhead camera perspective allows the viewer to trace the spatial path the dancer travels across the stage.",
+      "source": "to trace the dancer's path",
+      "stages": {
+        "video": {
+          "acceptance": "The top-down framing captures the dancer's displacement across the stage floor clearly enough that the trajectory of movement is visually traceable.",
+          "evidence": "Visual tracking of the dancer's center of mass position across sequential frames to confirm a visible path.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Does the camera move to follow the dancer, or is the path traced by the dancer's movement within a static frame?",
+        "Is the path clearly discernible?"
+      ],
+      "id": "R016"
+    },
+    {
+      "requirement": "The video freezes on the dancer's extended pose at the very end.",
+      "source": "Freeze on the extended pose at the end",
+      "stages": {
+        "video": {
+          "acceptance": "The final portion of the video consists of a static, motionless frame holding the dancer in the extended pose without any further bodily movement.",
+          "evidence": "Frame-differencing analysis showing zero pixel change in the dancer's area during the final segment of the clip.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "How long must the freeze last to satisfy the requirement?",
+        "Is the freeze abrupt or a held still?"
+      ],
+      "id": "R017"
+    },
+    {
+      "requirement": "During the final freeze frame, the lighting contracts or draws inward around the dancer.",
+      "source": "as the lighting draws in",
+      "stages": {
+        "video": {
+          "acceptance": "While the video is frozen on the extended pose, the illuminated area shrinks or converges inward toward the dancer's body, reducing the lit portion of the stage (e.g., spotlight narrows, edges darken, or overall illumination dims).",
+          "evidence": "Frame-by-frame luminance mapping during the freeze segment showing a decreasing radius or area of illumination centered on the dancer.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Does 'draws in' mean a spotlight narrowing, overall dimming, or vignetting?",
+        "Does the lighting change occur simultaneously with the freeze?"
+      ],
+      "id": "R018"
+    }
+  ],
+  "craft_dimensions": {
+    "rendering_quality": [
+      "text_rendering",
+      "material_and_boundary_quality"
+    ],
+    "text_presentation": [
+      "readability_and_occlusion",
+      "text_hierarchy_and_consistency"
+    ],
+    "visual_composition": [
+      "composition",
+      "color"
+    ],
+    "physical_and_motion_quality": [
+      "physical_plausibility",
+      "secondary_motion"
+    ],
+    "cinematography": [
+      "shot_duration_and_information_density",
+      "shot_scale_and_transitions"
+    ],
+    "subject_consistency": [
+      "identity_consistency",
+      "clothing_prop_and_logo_details"
+    ],
+    "artifacts": [
+      "residual_visual_artifacts"
+    ]
+  },
+  "construction_sha256": [],
+  "rubric_sha256": "5966d60f9485aefb4aa064a1b2ee02aebb43193d567607f75b4e89f09fd0db50"
+}

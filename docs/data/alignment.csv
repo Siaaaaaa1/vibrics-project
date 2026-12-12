@@ -1,0 +1,13 @@
+evaluator,kendall_x100,spearman_x100,pearson_x100,expert_a_order_pct,expert_b_order_pct,mean_order_pct
+CLIPScore,8.46,11.91,12.75,53.92,55.16,54.54
+VQAScore,-1.56,-1.89,-3.40,49.23,48.99,49.11
+VideoScore,-16.37,-21.96,-26.42,42.73,39.53,41.13
+VBench Quality,0.40,0.20,-1.10,49.71,50.73,50.22
+VBench Semantic,4.37,5.93,5.82,52.04,52.59,52.32
+VBench Temporal,4.54,5.81,7.37,52.60,52.30,52.45
+VBench Aesthetic,1.66,1.86,1.40,50.72,50.85,50.79
+Holistic VLM,42.65,50.48,55.37,52.66,54.88,53.77
+VideoArgus,41.49,52.49,57.43,65.41,67.45,66.43
+Vibrics (Utility),45.02,57.44,63.65,72.41,75.56,73.99
+Vibrics (Holistic),45.89,58.53,60.24,73.16,76.19,74.68
+Human–human,54.24,65.42,69.35,66.85,74.28,70.57

@@ -1,0 +1,189 @@
+{
+  "task_id": "q_ent_003",
+  "request": "Make a 15-second cyber-style indie game trailer in 16:9 at 720p. Show a pixel character walking through a wasteland and flash “ASH WALKER” as a hologram in the sky. End with the white walking-silhouette logo, the release date 2026.12.18, and a Steam banner reading “ASH WALKER”.",
+  "references": [],
+  "standard": "ash-rubric.json",
+  "source": "Supplementary HappyWan comparison. Independent samples, no fixed seed. Excluded from the paper results.",
+  "candidates": [
+    {
+      "id": "direct",
+      "video": "../media/ash/direct.mp4",
+      "sha256": "6ee05eb00f5f09d2701e087bc80ea57c440bd6b8bad3af191c5901910ef9d0b4",
+      "prompt": "Make a 15-second cyber-style indie game trailer in 16:9 at 720p. Show a pixel character walking through a wasteland and flash “ASH WALKER” as a hologram in the sky. End with the white walking-silhouette logo, the release date 2026.12.18, and a Steam banner reading “ASH WALKER”.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    },
+    {
+      "id": "refined",
+      "video": "../media/ash/refined.mp4",
+      "sha256": "4a116301869e811e895ffdd0ac9c10ed5a98bd86a107af7ce981508dfae5fa4a",
+      "prompt": "Global scene. A desolate, post-apocalyptic wasteland rendered in grayscale pixel art with subtle cyberpunk neon accents. The environment features smoking industrial towers, ruined skyscrapers, abandoned cars, and falling ash particles. The lighting is dim and atmospheric.\nSubjects. A pixel-art character wearing a hooded coat and carrying a backpack with a small orange light. The character walks with a steady, rhythmic gait.\nVisual style. Cyber-style indie game aesthetic. High contrast between the dark, gritty environment and bright cyan/white UI elements. Pixel art resolution with scanline effects for the hologram sequences.\n0–6 s. The pixel character walks from left to right across the foreground through the ruined cityscape. Smoke rises from factories in the background. The camera tracks the character's movement smoothly. Shot. Wide side-scrolling shot Audio. Ambient wind and the rhythmic sound of footsteps crunching on gravel/debris.\n6–8 s. Cut to a rear view of the character walking away down a debris-strewn street lined with wrecked cars. Small fires burn in the distance. The character continues moving forward into the depth of the scene. Shot. Static long shot from behind Audio. Footsteps continue, fading slightly as the character moves away. A low mechanical hum begins to rise.\n8–10 s. The text 'ASH WALKER' flashes brightly in the sky above the character in a holographic cyan style, surrounded by concentric targeting reticles and digital glitch effects. The hologram pulses once before fading out. Shot. Medium shot overlay Audio. A sharp, digital 'power-up' or scanning sound effect synchronized with the hologram flash.\n10–15 s. Fade to black, then reveal the final title card on a dark blue starfield background. Center screen shows the white walking-silhouette logo inside a circle. Below it is the release date '2026.12.18'. At the bottom is a Steam banner reading 'ASH WALKER'. Shot. Static graphic card Audio. Silence, followed by a short, melodic synth chime at the very end.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    }
+  ],
+  "original_rubric_sha256": "3d72028a2429e66617ddfa80717f501a1eef0c644fecf5dd358b56a0a61f433b",
+  "public_rubric_sha256": "44bdd73329612f50089878adfe930bd72f8468b8d92add67f2709bf5e4957874",
+  "note": "Only provider receipts were removed when generating the public rubric. Criteria and Craft dimensions are identical.",
+  "plan": {
+    "rationale": "The previous attempt successfully captured the visual style and content requirements, scoring high on craft. However, it failed the strict duration check (R001), delivering 15.04s instead of exactly 15.00s. This is likely due to frame rounding or generator settings. The revision focuses on enforcing the exact 15-second limit while preserving the successful scene breakdown: pixel character walking, holographic title flash, and the specific end card layout.",
+    "setup": {
+      "global_scene": "A desolate, post-apocalyptic wasteland rendered in grayscale pixel art with subtle cyberpunk neon accents. The environment features smoking industrial towers, ruined skyscrapers, abandoned cars, and falling ash particles. The lighting is dim and atmospheric.",
+      "subjects": [
+        "A pixel-art character wearing a hooded coat and carrying a backpack with a small orange light. The character walks with a steady, rhythmic gait."
+      ],
+      "visual_style": "Cyber-style indie game aesthetic. High contrast between the dark, gritty environment and bright cyan/white UI elements. Pixel art resolution with scanline effects for the hologram sequences."
+    },
+    "events": [
+      {
+        "start_s": 0,
+        "end_s": 6,
+        "action": "The pixel character walks from left to right across the foreground through the ruined cityscape. Smoke rises from factories in the background. The camera tracks the character's movement smoothly.",
+        "shot": "Wide side-scrolling shot",
+        "audio": "Ambient wind and the rhythmic sound of footsteps crunching on gravel/debris."
+      },
+      {
+        "start_s": 6,
+        "end_s": 8,
+        "action": "Cut to a rear view of the character walking away down a debris-strewn street lined with wrecked cars. Small fires burn in the distance. The character continues moving forward into the depth of the scene.",
+        "shot": "Static long shot from behind",
+        "audio": "Footsteps continue, fading slightly as the character moves away. A low mechanical hum begins to rise."
+      },
+      {
+        "start_s": 8,
+        "end_s": 10,
+        "action": "The text 'ASH WALKER' flashes brightly in the sky above the character in a holographic cyan style, surrounded by concentric targeting reticles and digital glitch effects. The hologram pulses once before fading out.",
+        "shot": "Medium shot overlay",
+        "audio": "A sharp, digital 'power-up' or scanning sound effect synchronized with the hologram flash."
+      },
+      {
+        "start_s": 10,
+        "end_s": 15,
+        "action": "Fade to black, then reveal the final title card on a dark blue starfield background. Center screen shows the white walking-silhouette logo inside a circle. Below it is the release date '2026.12.18'. At the bottom is a Steam banner reading 'ASH WALKER'.",
+        "shot": "Static graphic card",
+        "audio": "Silence, followed by a short, melodic synth chime at the very end."
+      }
+    ]
+  },
+  "observations": {
+    "direct": {
+      "properties": {
+        "duration_s": 15.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.9090909090909091,
+        "craft": 0.8857142857142858,
+        "utility": 0.8974025974025974,
+        "craft_dimensions": {
+          "rendering_quality": 0.9,
+          "text_presentation": 0.9,
+          "visual_composition": 0.8500000000000001,
+          "physical_and_motion_quality": 0.8,
+          "cinematography": 0.8,
+          "subject_consistency": 0.95,
+          "artifacts": 1.0
+        }
+      }
+    },
+    "refined": {
+      "properties": {
+        "duration_s": 15.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.9090909090909091,
+        "craft": 0.7928571428571429,
+        "utility": 0.8509740259740259,
+        "craft_dimensions": {
+          "rendering_quality": 0.8,
+          "text_presentation": 0.9,
+          "visual_composition": 0.7,
+          "physical_and_motion_quality": 0.55,
+          "cinematography": 0.8,
+          "subject_consistency": 0.9,
+          "artifacts": 0.9
+        }
+      }
+    }
+  },
+  "video_judgments": {
+    "R001": {
+      "direct": "not_met",
+      "refined": "not_met"
+    },
+    "R002": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R003": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R004": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R005": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R006": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R007": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R008": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R009": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R010": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R011": {
+      "direct": "met",
+      "refined": "met"
+    }
+  },
+  "scene_review": {
+    "cue": 9.1,
+    "goal": "Bring the logo, date and Steam banner together.",
+    "observation": "The Direct shot leaves the walker small in a wide street. The revised camera brings the figure and the cyan title forward. Both clips spell ASH WALKER correctly.",
+    "diagnosis": "The plan reserves 8–10 s for the hologram, then introduces the walking icon, date and Steam banner. Listen for the chime as the last line appears. The Direct clip shows the complete card for longer.",
+    "review": "Both clips pass the same content checks. The revised clip scores lower on Craft. This pair shows a trade-off between the scale of the title and time to read the end card."
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "task_id": "q_ent_003",
+  "source": {
+    "request": "Make a 15-second cyber-style indie game trailer in 16:9 at 720p. Show a pixel character walking through a wasteland and flash “ASH WALKER” as a hologram in the sky. End with the white walking-silhouette logo, the release date 2026.12.18, and a Steam banner reading “ASH WALKER”.",
+    "references": []
+  },
+  "criteria": [
+    {
+      "requirement": "The trailer duration is exactly 15 seconds.",
+      "source": "Make a 15-second cyber-style indie game trailer",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies a 15-second duration.",
+          "evidence": "Prompt text contains '15-second'."
+        },
+        "video": {
+          "acceptance": "The clip lasts 15 seconds.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "duration_s",
+            "operator": "eq",
+            "value": 15
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R001"
+    },
+    {
+      "requirement": "The video aspect ratio is 16:9 (approximately 1.7778).",
+      "source": "in 16:9",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies a 16:9 aspect ratio.",
+          "evidence": "Prompt text contains '16:9'."
+        },
+        "video": {
+          "acceptance": "The video aspect ratio (width / height) equals 1.7778.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "aspect_ratio",
+            "operator": "eq",
+            "value": 1.7778
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R002"
+    },
+    {
+      "requirement": "The video resolution height is 720 pixels (720p).",
+      "source": "at 720p",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies 720p resolution.",
+          "evidence": "Prompt text contains '720p'."
+        },
+        "video": {
+          "acceptance": "The video frame height is 720 pixels.",
+          "evidence": "Stream metadata.",
+          "channel": "programmatic",
+          "test": {
+            "metric": "height",
+            "operator": "eq",
+            "value": 720
+          }
+        }
+      },
+      "challenges": [],
+      "id": "R003"
+    },
+    {
+      "requirement": "The trailer uses a cyber-style visual aesthetic.",
+      "source": "cyber-style indie game trailer",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies a cyber-style aesthetic.",
+          "evidence": "Prompt text contains 'cyber-style'."
+        },
+        "video": {
+          "acceptance": "The visual style exhibits cyber-themed aesthetics such as neon colors, digital glitches, or futuristic elements consistent with indie game trailers.",
+          "evidence": "Frame inspection for cyberpunk visual motifs and indie trailer conventions.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What specific visual elements define 'cyber-style' in this context?"
+      ],
+      "id": "R004"
+    },
+    {
+      "requirement": "The trailer is for an indie game.",
+      "source": "indie game trailer",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies an indie game trailer.",
+          "evidence": "Prompt text contains 'indie game trailer'."
+        },
+        "video": {
+          "acceptance": "The visual presentation matches indie game trailer conventions (e.g., pixel art, stylized graphics, emphasis on unique art direction).",
+          "evidence": "Visual inspection of art style, character design, and overall indie aesthetic.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What distinguishes an indie game trailer from other game trailers in visual terms?"
+      ],
+      "id": "R005"
+    },
+    {
+      "requirement": "The trailer shows a pixel-art character walking through a wasteland.",
+      "source": "Show a pixel character walking through a wasteland",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies a pixel character walking through a wasteland.",
+          "evidence": "Prompt text contains 'pixel character walking through a wasteland'."
+        },
+        "video": {
+          "acceptance": "A character rendered in pixel-art style is visually depicted performing a walking animation within a wasteland setting.",
+          "evidence": "Frame inspection showing pixel-art sprite and desolate background terrain.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "How many frames must the walking sequence occupy to satisfy 'show'?",
+        "Must the walking animation be continuous or can it be shown in segments?"
+      ],
+      "id": "R006"
+    },
+    {
+      "requirement": "The text \"ASH WALKER\" flashes in the sky styled as a hologram.",
+      "source": "flash “ASH WALKER” as a hologram in the sky",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies flashing 'ASH WALKER' as a hologram in the sky.",
+          "evidence": "Prompt text contains 'flash “ASH WALKER” as a hologram in the sky'."
+        },
+        "video": {
+          "acceptance": "The exact text 'ASH WALKER' appears in the upper portion of the frame (sky) with a flashing holographic visual effect.",
+          "evidence": "Frame inspection for text content, spatial placement in the sky region, flashing behavior (e.g., blinks or pulses), and holographic styling.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What constitutes a 'hologram' visual style?",
+        "How fast must the flash occur?",
+        "Is a single appearance sufficient or are multiple blinks required?"
+      ],
+      "id": "R007"
+    },
+    {
+      "requirement": "The trailer ends with a white walking-silhouette logo.",
+      "source": "End with the white walking-silhouette logo",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies ending with the white walking-silhouette logo.",
+          "evidence": "Prompt text contains 'End with the white walking-silhouette logo'."
+        },
+        "video": {
+          "acceptance": "The final shot shows a white silhouette of a walking figure as a logo.",
+          "evidence": "Visual inspection of the last frames showing a white walking silhouette used as a logo.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "How long must the logo be displayed at the end?",
+        "Must the logo be static or animated?"
+      ],
+      "id": "R008"
+    },
+    {
+      "requirement": "The release date 2026.12.18 is displayed at the end of the trailer.",
+      "source": "and the release date 2026.12.18",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies the release date 2026.12.18.",
+          "evidence": "Prompt text contains '2026.12.18'."
+        },
+        "video": {
+          "acceptance": "The exact text '2026.12.18' is visible on screen during the ending sequence of the trailer.",
+          "evidence": "Frame inspection of the final segment for the date string.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "Must the date be displayed simultaneously with the logo and Steam banner?",
+        "What should be the duration and placement of the date text?"
+      ],
+      "id": "R009"
+    },
+    {
+      "requirement": "A Steam banner reading \"ASH WALKER\" is displayed at the end of the trailer.",
+      "source": "and a Steam banner reading “ASH WALKER”",
+      "stages": {
+        "prompt": {
+          "acceptance": "The prompt specifies a Steam banner reading 'ASH WALKER' at the end.",
+          "evidence": "Prompt text contains 'Steam banner reading “ASH WALKER”'."
+        },
+        "video": {
+          "acceptance": "A UI element resembling a Steam store banner containing the exact text 'ASH WALKER' is visible during the ending sequence.",
+          "evidence": "Frame inspection of the final segment for Steam-styled banner and text match.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [
+        "What defines a 'Steam banner' visually? Must it include the Steam logo?",
+        "Must the banner be displayed simultaneously with the logo and release date?"
+      ],
+      "id": "R010"
+    },
+    {
+      "requirement": "The walking-silhouette logo, release date, and Steam banner appear together at the end of the trailer.",
+      "source": "End with the white walking-silhouette logo, the release date 2026.12.18, and a Steam banner reading “ASH WALKER”.",
+      "stages": {
+        "video": {
+          "acceptance": "The white walking-silhouette logo, the text '2026.12.18', and the Steam banner reading 'ASH WALKER' are all simultaneously present on screen at the conclusion of the trailer.",
+          "evidence": "Frame inspection of the final frames confirming co-occurrence of all three elements.",
+          "channel": "visual"
+        }
+      },
+      "challenges": [],
+      "id": "R011"
+    }
+  ],
+  "craft_dimensions": {
+    "rendering_quality": [
+      "text_rendering",
+      "material_and_boundary_quality"
+    ],
+    "text_presentation": [
+      "readability_and_occlusion",
+      "text_hierarchy_and_consistency"
+    ],
+    "visual_composition": [
+      "composition",
+      "color"
+    ],
+    "physical_and_motion_quality": [
+      "physical_plausibility",
+      "secondary_motion"
+    ],
+    "cinematography": [
+      "shot_duration_and_information_density",
+      "shot_scale_and_transitions"
+    ],
+    "subject_consistency": [
+      "identity_consistency",
+      "clothing_prop_and_logo_details"
+    ],
+    "artifacts": [
+      "residual_visual_artifacts"
+    ]
+  },
+  "construction_sha256": [],
+  "rubric_sha256": "44bdd73329612f50089878adfe930bd72f8468b8d92add67f2709bf5e4957874"
+}

@@ -1,0 +1,218 @@
+{
+  "review_note": "Frame review at 8.4 seconds shows the refined camera rising above the bridge. The automated R011 pass for the underpass is incorrect. R008 has insufficient evidence, so refined Fulfillment and Utility are unresolved.",
+  "task_id": "q_traj_005",
+  "request": "Make a 10-second continuous aerial shot through a Southeast Asian-style floating market in 16:9 at 720p. Enter low over the water from the left and glide between the sides of the boats and the fruit stalls. Show the ripples as the camera passes under the bridge, with fruit stalls and waving vendors on wooden boats on both sides. Rise at the end to reveal the whole market.",
+  "references": [],
+  "candidates": [
+    {
+      "id": "initial",
+      "video": "../media/happywan/initial.mp4",
+      "prompt": "Make a 10-second continuous aerial shot through a Southeast Asian-style floating market in 16:9 at 720p. Enter low over the water from the left and glide between the sides of the boats and the fruit stalls. Show the ripples as the camera passes under the bridge, with fruit stalls and waving vendors on wooden boats on both sides. Rise at the end to reveal the whole market.",
+      "sha256": "d7051d92a6e6db2e2e34504b18c1fdc4b528dcf8429424cffe05f2bafdafafaa",
+      "generator": {
+        "name": "happywan",
+        "settings": {
+          "reference_task_type": "auto",
+          "resolution": "720P",
+          "ratio": "16:9",
+          "audio": true,
+          "duration_s": 10
+        },
+        "seed_control": "unavailable"
+      }
+    },
+    {
+      "id": "refined",
+      "video": "../media/happywan/refined.mp4",
+      "prompt": "Global scene. A vibrant Southeast Asian floating market on a canal during the day. Wooden stilt houses line the banks. A white arched pedestrian bridge spans the waterway in the middle distance. The water is greenish-brown with visible surface texture.\nSubjects. Wooden long-tail boats moored along both sides of the canal, heavily laden with tropical fruits like pomelos, oranges, and mangoes. Vendors wearing traditional conical hats standing or sitting in the boats. Fruit stalls on the riverbanks covered by colorful umbrellas.\nVisual style. Realistic 4K travel documentary footage, bright natural sunlight, high saturation for fruit colors, continuous single-shot flow.\n0–3 s. Camera enters from the far left edge of the frame, gliding over the open water towards the center of the canal. It maintains an aerial perspective, positioned just above the height of the boat prows. Fruit stalls are visible on the right bank approaching. Shot. Medium-wide aerial shot moving right-to-center. Audio. Ambient sounds of water lapping against wood and distant market chatter.\n3–6 s. Camera aligns with the center of the canal and proceeds forward, passing between rows of wooden boats loaded with yellow pomelos and green fruits. Vendors on both sides look up and wave. The camera approaches the white arched bridge overhead. Shot. Forward tracking shot through the corridor of boats. Audio. Sounds of vendors calling out greetings and the rustle of leaves.\n6–8 s. Camera passes directly underneath the white arched bridge. As it emerges into the light on the other side, emphasize the distinct circular ripples spreading across the water surface beneath the bridge's shadow. Boats continue to line both sides. Shot. Low-angle aerial pass-through under the bridge structure. Audio. Echoing sound under the bridge transitioning back to open air.\n8–10 s. Immediately after clearing the bridge, the camera smoothly rises vertically and tilts slightly down, pulling back to reveal the full expanse of the floating market stretching into the distance with hundreds of boats and people. Shot. High-angle establishing drone shot rising rapidly. Audio. Swelling ambient market noise fading into a wide, panoramic wind sound.",
+      "generator": {
+        "name": "happywan",
+        "settings": {
+          "reference_task_type": "auto",
+          "resolution": "720P",
+          "ratio": "16:9",
+          "audio": true,
+          "duration_s": 10
+        },
+        "seed_control": "unavailable"
+      },
+      "sha256": "dcf6081dbe1729865f1a04ed3334be8d5babda01641c0fa95f76906a103db512"
+    }
+  ],
+  "standard": "happywan-rubric.json",
+  "source": "Supplementary generation after the paper submission. Independent draws without seed control.",
+  "public_rubric_sha256": "12368183da07f50df1cac436f52ed39252e4bdf8b42b0fd6239081c8a19f57d3",
+  "original_rubric_sha256": "6f474da640590907558b92f35924cbd7755e9adbec5795dd6af9e25a118693c3",
+  "rubric_note": "Provider receipts were removed from the public copy. All criteria and Craft dimensions are unchanged.",
+  "plan": {
+    "rationale": "The previous attempt failed to meet the core camera movement requirements, specifically the aerial perspective (R006), the entry vector from the left (R009), the visibility of water ripples under the bridge (R012), and the final rise to reveal the market (R017, R018). The video was generated as a low-level boat POV. To fix this, I will explicitly instruct the generator to simulate a drone/aerial camera that starts low but distinctively moves in from the left side, maintains an elevated view above the boats, highlights surface ripples during the bridge pass, and executes a vertical crane-up motion at the end to show the wide layout.",
+    "setup": {
+      "global_scene": "A vibrant Southeast Asian floating market on a canal during the day. Wooden stilt houses line the banks. A white arched pedestrian bridge spans the waterway in the middle distance. The water is greenish-brown with visible surface texture.",
+      "subjects": [
+        "Wooden long-tail boats moored along both sides of the canal, heavily laden with tropical fruits like pomelos, oranges, and mangoes.",
+        "Vendors wearing traditional conical hats standing or sitting in the boats.",
+        "Fruit stalls on the riverbanks covered by colorful umbrellas."
+      ],
+      "visual_style": "Realistic 4K travel documentary footage, bright natural sunlight, high saturation for fruit colors, continuous single-shot flow."
+    },
+    "events": [
+      {
+        "start_s": 0,
+        "end_s": 3,
+        "action": "Camera enters from the far left edge of the frame, gliding over the open water towards the center of the canal. It maintains an aerial perspective, positioned just above the height of the boat prows. Fruit stalls are visible on the right bank approaching.",
+        "shot": "Medium-wide aerial shot moving right-to-center.",
+        "audio": "Ambient sounds of water lapping against wood and distant market chatter."
+      },
+      {
+        "start_s": 3,
+        "end_s": 6,
+        "action": "Camera aligns with the center of the canal and proceeds forward, passing between rows of wooden boats loaded with yellow pomelos and green fruits. Vendors on both sides look up and wave. The camera approaches the white arched bridge overhead.",
+        "shot": "Forward tracking shot through the corridor of boats.",
+        "audio": "Sounds of vendors calling out greetings and the rustle of leaves."
+      },
+      {
+        "start_s": 6,
+        "end_s": 8,
+        "action": "Camera passes directly underneath the white arched bridge. As it emerges into the light on the other side, emphasize the distinct circular ripples spreading across the water surface beneath the bridge's shadow. Boats continue to line both sides.",
+        "shot": "Low-angle aerial pass-through under the bridge structure.",
+        "audio": "Echoing sound under the bridge transitioning back to open air."
+      },
+      {
+        "start_s": 8,
+        "end_s": 10,
+        "action": "Immediately after clearing the bridge, the camera smoothly rises vertically and tilts slightly down, pulling back to reveal the full expanse of the floating market stretching into the distance with hundreds of boats and people.",
+        "shot": "High-angle establishing drone shot rising rapidly.",
+        "audio": "Swelling ambient market noise fading into a wide, panoramic wind sound."
+      }
+    ]
+  },
+  "video_judgments": {
+    "R001": {
+      "initial": "not_met",
+      "refined": "not_met"
+    },
+    "R002": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R003": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R004": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R005": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R006": {
+      "initial": "not_met",
+      "refined": "met"
+    },
+    "R007": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R008": {
+      "initial": "met",
+      "refined": "insufficient_evidence"
+    },
+    "R009": {
+      "initial": "not_met",
+      "refined": "met"
+    },
+    "R010": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R011": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R012": {
+      "initial": "not_met",
+      "refined": "not_met"
+    },
+    "R013": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R014": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R015": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R016": {
+      "initial": "met",
+      "refined": "met"
+    },
+    "R017": {
+      "initial": "not_met",
+      "refined": "met"
+    },
+    "R018": {
+      "initial": "not_met",
+      "refined": "met"
+    }
+  },
+  "score_changes": {
+    "fulfillment": null,
+    "craft": -0.07499999999999996,
+    "utility": null
+  },
+  "observations": {
+    "initial": {
+      "properties": {
+        "duration_s": 10.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.6666666666666666,
+        "craft": 0.725,
+        "utility": 0.6958333333333333,
+        "craft_dimensions": {
+          "rendering_quality": 0.75,
+          "text_presentation": 0.8,
+          "visual_composition": 0.625,
+          "physical_and_motion_quality": 0.6,
+          "cinematography": 0.6499999999999999,
+          "subject_consistency": 0.8500000000000001,
+          "artifacts": 0.8
+        }
+      }
+    },
+    "refined": {
+      "properties": {
+        "duration_s": 10.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": null,
+        "craft": 0.65,
+        "utility": null,
+        "craft_dimensions": {
+          "rendering_quality": 0.4,
+          "text_presentation": null,
+          "visual_composition": 0.7,
+          "physical_and_motion_quality": 0.4,
+          "cinematography": 0.6499999999999999,
+          "subject_consistency": 0.95,
+          "artifacts": 0.8
+        }
+      }
+    }
+  }
+}

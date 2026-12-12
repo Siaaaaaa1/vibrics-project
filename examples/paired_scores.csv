@@ -1,0 +1,7 @@
+task_id,expert,candidate_id,prediction,rating
+display-demo,expert-a,clip-a,8,9
+display-demo,expert-a,clip-b,6,7
+display-demo,expert-b,clip-a,8,8
+display-demo,expert-b,clip-b,6,6
+motion-demo,expert-a,clip-a,8,4
+motion-demo,expert-a,clip-b,8,7

@@ -1,0 +1,215 @@
+{
+  "task_id": "q_dance_008",
+  "request": "Make a 15-second contemporary dance video in 16:9 at 720p. On an empty stage, the dancer improvises from a curled-up position to an extended pose. Let the light and shadow follow the body's rhythm and move from dark to bright. Use low cello music to take the mood from tension to release. Film from above to trace the dancer's path. Freeze on the extended pose at the end as the lighting draws in.",
+  "references": [],
+  "standard": "stage-rubric.json",
+  "source": "Supplementary HappyWan comparison. Independent samples, no fixed seed. Excluded from the paper results.",
+  "candidates": [
+    {
+      "id": "direct",
+      "video": "../media/stage/direct.mp4",
+      "sha256": "5953c15fdbe7cf0348ffac3291e322c6a96da286738005441a67363a27cb45d6",
+      "prompt": "Make a 15-second contemporary dance video in 16:9 at 720p. On an empty stage, the dancer improvises from a curled-up position to an extended pose. Let the light and shadow follow the body's rhythm and move from dark to bright. Use low cello music to take the mood from tension to release. Film from above to trace the dancer's path. Freeze on the extended pose at the end as the lighting draws in.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    },
+    {
+      "id": "refined",
+      "video": "../media/stage/refined.mp4",
+      "sha256": "182190a8182edd7c71d3d6a0cb83d3013f45dbb1432bdc3793d44afde5f46c83",
+      "prompt": "Global scene. A minimalist, empty contemporary dance stage with dark wooden flooring. The environment is devoid of props or scenery. Lighting is dramatic and dynamic, starting very dim and evolving into bright, focused illumination that interacts with the dancer's movement.\nSubjects. One solo contemporary dancer wearing sleek, form-fitting black attire that allows for fluid movement. The dancer has an athletic build capable of both grounded floor work and high extensions.\nVisual style. Cinematic overhead shot (bird's-eye view) capturing the full stage. High contrast between light and shadow. The visual style emphasizes the geometry of the body against the negative space of the stage.\n0–3 s. The scene opens in near darkness. A single, faint spotlight illuminates the center of the stage. The dancer begins in a tight, curled-up fetal position on the floor. As the first note sounds, the dancer slowly uncurls, initiating a fluid, improvisational movement sequence. Shot. Static top-down camera angle. Focus is centered on the curled figure. Audio. Low-pitched cello music begins with dissonant, tight, and unresolved notes, creating a sense of tension and confinement.\n3–8 s. The dancer rises from the floor, moving with weight and momentum. They transition through a series of expressive contemporary movements—rolling, arching the back, and extending limbs. The dancer travels diagonally across the stage floor, leaving a visible path of movement. The lighting gradually brightens and shifts, casting long, dynamic shadows that mimic the dancer's rhythm. Shot. Camera remains fixed overhead, capturing the diagonal traversal across the wooden floor. The lighting intensity increases noticeably during this segment. Audio. The cello melody becomes more active but retains underlying tension. The tempo picks up slightly to match the movement's energy.\n8–12 s. The dancer reaches the far side of the stage and begins the final phase of the improvisation. They execute a large, sweeping motion, pushing off the floor to achieve maximum height and extension. The body stretches out fully—one leg extended high behind, arms reaching wide, torso elongated—creating a star-like shape. Shot. Overhead view captures the expansion of the dancer's silhouette. The lighting becomes bright and warm, highlighting the extended form. Audio. The music resolves into a major key or consonant chord, signifying release and openness. The sound swells in volume and brightness.\n12–15 s. The dancer holds the fully extended pose perfectly still. This is a freeze frame moment. Simultaneously, the surrounding light contracts inward, narrowing the spotlight to tightly encircle only the dancer's body, while the rest of the stage fades to black. Shot. Strict freeze on the extended pose. Visual focus narrows as the vignette effect intensifies, drawing the eye solely to the illuminated figure. Audio. The cello sustains a final, resonant, and peaceful note that fades out completely by the last second.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 15,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    }
+  ],
+  "original_rubric_sha256": "880681ad123c2da1a841afc69ddf9f2ecb8abe4cf2872c8b2bded7b73a7f850e",
+  "public_rubric_sha256": "5966d60f9485aefb4aa064a1b2ee02aebb43193d567607f75b4e89f09fd0db50",
+  "note": "Only provider receipts were removed when generating the public rubric. Criteria and Craft dimensions are identical.",
+  "plan": {
+    "rationale": "The previous attempt failed several critical requirements. First, the video duration was slightly over 15 seconds (R001). Second, the final pose was not fully extended (R009); the dancer remained low to the ground rather than reaching maximum extension. Third, the cello music lacked a clear progression from tension to release (R014), remaining consistently melancholic. Fourth, the dancer did not travel across the stage enough to 'trace a path' effectively (R016), staying mostly in one spot. Finally, there was no distinct freeze frame at the end where lighting draws in (R017, R018). The revised plan addresses these by explicitly scripting the movement trajectory, defining the specific 'extended' body shape, detailing the musical arc, and enforcing a static ending with lighting contraction.",
+    "setup": {
+      "global_scene": "A minimalist, empty contemporary dance stage with dark wooden flooring. The environment is devoid of props or scenery. Lighting is dramatic and dynamic, starting very dim and evolving into bright, focused illumination that interacts with the dancer's movement.",
+      "subjects": "One solo contemporary dancer wearing sleek, form-fitting black attire that allows for fluid movement. The dancer has an athletic build capable of both grounded floor work and high extensions.",
+      "visual_style": "Cinematic overhead shot (bird's-eye view) capturing the full stage. High contrast between light and shadow. The visual style emphasizes the geometry of the body against the negative space of the stage."
+    },
+    "events": [
+      {
+        "start_s": 0,
+        "end_s": 3,
+        "action": "The scene opens in near darkness. A single, faint spotlight illuminates the center of the stage. The dancer begins in a tight, curled-up fetal position on the floor. As the first note sounds, the dancer slowly uncurls, initiating a fluid, improvisational movement sequence.",
+        "shot": "Static top-down camera angle. Focus is centered on the curled figure.",
+        "audio": "Low-pitched cello music begins with dissonant, tight, and unresolved notes, creating a sense of tension and confinement."
+      },
+      {
+        "start_s": 3,
+        "end_s": 8,
+        "action": "The dancer rises from the floor, moving with weight and momentum. They transition through a series of expressive contemporary movements—rolling, arching the back, and extending limbs. The dancer travels diagonally across the stage floor, leaving a visible path of movement. The lighting gradually brightens and shifts, casting long, dynamic shadows that mimic the dancer's rhythm.",
+        "shot": "Camera remains fixed overhead, capturing the diagonal traversal across the wooden floor. The lighting intensity increases noticeably during this segment.",
+        "audio": "The cello melody becomes more active but retains underlying tension. The tempo picks up slightly to match the movement's energy."
+      },
+      {
+        "start_s": 8,
+        "end_s": 12,
+        "action": "The dancer reaches the far side of the stage and begins the final phase of the improvisation. They execute a large, sweeping motion, pushing off the floor to achieve maximum height and extension. The body stretches out fully—one leg extended high behind, arms reaching wide, torso elongated—creating a star-like shape.",
+        "shot": "Overhead view captures the expansion of the dancer's silhouette. The lighting becomes bright and warm, highlighting the extended form.",
+        "audio": "The music resolves into a major key or consonant chord, signifying release and openness. The sound swells in volume and brightness."
+      },
+      {
+        "start_s": 12,
+        "end_s": 15,
+        "action": "The dancer holds the fully extended pose perfectly still. This is a freeze frame moment. Simultaneously, the surrounding light contracts inward, narrowing the spotlight to tightly encircle only the dancer's body, while the rest of the stage fades to black.",
+        "shot": "Strict freeze on the extended pose. Visual focus narrows as the vignette effect intensifies, drawing the eye solely to the illuminated figure.",
+        "audio": "The cello sustains a final, resonant, and peaceful note that fades out completely by the last second."
+      }
+    ]
+  },
+  "observations": {
+    "direct": {
+      "properties": {
+        "duration_s": 15.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": null,
+        "craft": 0.6583333333333333,
+        "utility": null,
+        "craft_dimensions": {
+          "rendering_quality": 0.4,
+          "text_presentation": null,
+          "visual_composition": 0.65,
+          "physical_and_motion_quality": 0.7,
+          "cinematography": 0.7,
+          "subject_consistency": 0.9,
+          "artifacts": 0.6
+        }
+      }
+    },
+    "refined": {
+      "properties": {
+        "duration_s": 15.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": null,
+        "craft": 0.675,
+        "utility": null,
+        "craft_dimensions": {
+          "rendering_quality": 0.6,
+          "text_presentation": null,
+          "visual_composition": 0.7,
+          "physical_and_motion_quality": 0.8,
+          "cinematography": 0.75,
+          "subject_consistency": 0.6,
+          "artifacts": 0.6
+        }
+      }
+    }
+  },
+  "video_judgments": {
+    "R001": {
+      "direct": "not_met",
+      "refined": "not_met"
+    },
+    "R002": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R003": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R004": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R005": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R006": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R007": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R008": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R009": {
+      "direct": "not_met",
+      "refined": "met"
+    },
+    "R010": {
+      "direct": "met",
+      "refined": "insufficient_evidence"
+    },
+    "R011": {
+      "direct": "insufficient_evidence",
+      "refined": "met"
+    },
+    "R012": {
+      "direct": "insufficient_evidence",
+      "refined": "not_met"
+    },
+    "R013": {
+      "direct": "met",
+      "refined": "not_met"
+    },
+    "R014": {
+      "direct": "not_met",
+      "refined": "not_met"
+    },
+    "R015": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R016": {
+      "direct": "insufficient_evidence",
+      "refined": "met"
+    },
+    "R017": {
+      "direct": "not_met",
+      "refined": "met"
+    },
+    "R018": {
+      "direct": "not_met",
+      "refined": "insufficient_evidence"
+    }
+  },
+  "scene_review": {
+    "cue": 13.1,
+    "goal": "Hold the final pose as the light closes in.",
+    "observation": "The Direct dancer is still turning. On the right the dancer holds a full stretch as a broad pool of light narrows to a circle. Loop the last few seconds to hear the closing accent.",
+    "diagnosis": "The Direct clip stays close to one pool of light and keeps moving into the ending. The revised plan starts in near darkness, opens the stage as the dancer moves and reserves 12–15 s for the final stretch and closing spotlight.",
+    "review": "The pose and final hold passed in the revised clip. The automated check for the contracting light was inconclusive. Compare 12.0 s and 13.1 s directly. The music adds higher strings and misses the low cello criterion."
+  }
+}

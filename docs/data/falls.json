@@ -1,0 +1,169 @@
+{
+  "task_id": "q_traj_025",
+  "request": "Make a 10-second overhead waterfall video in 16:9 at 720p. Shoot straight down from above the falls and overlay flow rate, vertical drop, and water pressure like an engineering monitoring display.",
+  "references": [],
+  "standard": "falls-rubric.json",
+  "source": "Supplementary HappyWan comparison. Independent samples, no fixed seed. Excluded from the paper results.",
+  "candidates": [
+    {
+      "id": "direct",
+      "video": "../media/falls/direct.mp4",
+      "sha256": "dd457d3d303ccc2c015e7af807627632ac568d4b1816efcb9c89b29e030747fa",
+      "prompt": "Make a 10-second overhead waterfall video in 16:9 at 720p. Shoot straight down from above the falls and overlay flow rate, vertical drop, and water pressure like an engineering monitoring display.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 10,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    },
+    {
+      "id": "refined",
+      "video": "../media/falls/refined.mp4",
+      "sha256": "68f4ab3805bcc71885cbb3ff9dfe2071edf270ccfa04149efa3e98b5c3e94ba8",
+      "prompt": "Scene. A powerful, wide waterfall cascading over dark, jagged rocks into a turbulent plunge pool. The environment is rugged and natural, likely a mountainous region. The lighting is diffuse daylight, highlighting the texture of the white water against the dark stone.\nSubjects. The waterfall itself is the primary subject. An overlay of digital engineering monitoring graphics acts as a secondary subject layer.\nVisual style. Photorealistic aerial cinematography combined with a high-tech Heads-Up Display (HUD) aesthetic. The video looks like a drone feed from a hydroelectric survey or environmental monitoring station. High contrast between the organic chaos of the water and the rigid, clean lines of the data overlays.\n0–5 s. Camera maintains a static, perfectly vertical top-down shot directly above the crest of the waterfall. Water rushes downward toward the bottom of the frame. A translucent black HUD interface appears instantly. Top-left panel displays 'FLOW RATE' with a value starting at '12.4 m³/s'. Top-right panel shows 'VERTICAL DROP' fixed at '11.5 m'. Bottom-right panel reads 'WATER PRESSURE' at '122 kPa'. Bottom-left features a live waveform graph labeled 'PRESSURE'. Shot. Extreme long shot, nadir angle (straight down), static camera. Audio. Loud, continuous roar of rushing water, deep bass rumble of the falls hitting the pool below, occasional splashing sounds.\n5–10 s. The view remains unchanged, holding the steady overhead perspective on the churning water. The HUD values fluctuate slightly to simulate live telemetry: Flow rate ticks up to '12.5 m³/s', and Water pressure rises to '123 kPa'. The waveform graph continues to oscillate dynamically. The video ends abruptly at the 10-second mark. Shot. Extreme long shot, nadir angle (straight down), static camera. Audio. Sustained heavy flow of water, consistent volume, fading out sharply at the end of the clip.",
+      "generator": {
+        "name": "happywan",
+        "seed_control": "unavailable",
+        "settings": {
+          "duration_s": 10,
+          "ratio": "16:9",
+          "resolution": "720P",
+          "audio": true,
+          "reference_task_type": "auto"
+        }
+      }
+    }
+  ],
+  "original_rubric_sha256": "8d2b0bc617c3df7649f2087fc99ed7a2c1c3b17669e4850459a7ebb177036b34",
+  "public_rubric_sha256": "16c7ea104658ea48f76a95275a8ef054677c81c8658c29b92ec423c1303b73be",
+  "note": "Only provider receipts were removed when generating the public rubric. Criteria and Craft dimensions are identical.",
+  "plan": {
+    "rationale": "The previous attempt successfully captured the visual aesthetic of an overhead waterfall with a convincing engineering HUD. However, it failed the strict duration requirement (10.04s vs 10s) and featured incorrect audio (mechanical rumbling instead of natural water sounds). The refinement plan focuses on explicitly locking the duration to exactly 10 seconds in the prompt instructions to guide the generator's timing. Additionally, the audio description is completely revised to request realistic hydro-acoustic sounds (roaring water) that match the visual content, ensuring a cohesive sensory experience.",
+    "setup": {
+      "scene": "A powerful, wide waterfall cascading over dark, jagged rocks into a turbulent plunge pool. The environment is rugged and natural, likely a mountainous region. The lighting is diffuse daylight, highlighting the texture of the white water against the dark stone.",
+      "subjects": "The waterfall itself is the primary subject. An overlay of digital engineering monitoring graphics acts as a secondary subject layer.",
+      "visual_style": "Photorealistic aerial cinematography combined with a high-tech Heads-Up Display (HUD) aesthetic. The video looks like a drone feed from a hydroelectric survey or environmental monitoring station. High contrast between the organic chaos of the water and the rigid, clean lines of the data overlays."
+    },
+    "events": [
+      {
+        "start_s": 0,
+        "end_s": 5,
+        "action": "Camera maintains a static, perfectly vertical top-down shot directly above the crest of the waterfall. Water rushes downward toward the bottom of the frame. A translucent black HUD interface appears instantly. Top-left panel displays 'FLOW RATE' with a value starting at '12.4 m³/s'. Top-right panel shows 'VERTICAL DROP' fixed at '11.5 m'. Bottom-right panel reads 'WATER PRESSURE' at '122 kPa'. Bottom-left features a live waveform graph labeled 'PRESSURE'.",
+        "shot": "Extreme long shot, nadir angle (straight down), static camera.",
+        "audio": "Loud, continuous roar of rushing water, deep bass rumble of the falls hitting the pool below, occasional splashing sounds."
+      },
+      {
+        "start_s": 5,
+        "end_s": 10,
+        "action": "The view remains unchanged, holding the steady overhead perspective on the churning water. The HUD values fluctuate slightly to simulate live telemetry: Flow rate ticks up to '12.5 m³/s', and Water pressure rises to '123 kPa'. The waveform graph continues to oscillate dynamically. The video ends abruptly at the 10-second mark.",
+        "shot": "Extreme long shot, nadir angle (straight down), static camera.",
+        "audio": "Sustained heavy flow of water, consistent volume, fading out sharply at the end of the clip."
+      }
+    ]
+  },
+  "observations": {
+    "direct": {
+      "properties": {
+        "duration_s": 10.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.9,
+        "craft": 0.725,
+        "utility": 0.8125,
+        "craft_dimensions": {
+          "rendering_quality": 0.6,
+          "text_presentation": 0.8,
+          "visual_composition": 0.8,
+          "physical_and_motion_quality": 0.5,
+          "cinematography": 0.8500000000000001,
+          "subject_consistency": 0.925,
+          "artifacts": 0.6
+        }
+      }
+    },
+    "refined": {
+      "properties": {
+        "duration_s": 10.041667,
+        "width": 1280,
+        "height": 720,
+        "fps": 24.0,
+        "aspect_ratio": 1.7777777777777777,
+        "has_audio": true
+      },
+      "scores": {
+        "fulfillment": 0.9,
+        "craft": 0.7357142857142858,
+        "utility": 0.8178571428571428,
+        "craft_dimensions": {
+          "rendering_quality": 0.8,
+          "text_presentation": 0.7,
+          "visual_composition": 0.65,
+          "physical_and_motion_quality": 0.6000000000000001,
+          "cinematography": 0.9,
+          "subject_consistency": 0.8,
+          "artifacts": 0.7
+        }
+      }
+    }
+  },
+  "video_judgments": {
+    "R001": {
+      "direct": "not_met",
+      "refined": "not_met"
+    },
+    "R002": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R003": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R004": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R005": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R006": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R007": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R008": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R009": {
+      "direct": "met",
+      "refined": "met"
+    },
+    "R010": {
+      "direct": "met",
+      "refined": "met"
+    }
+  },
+  "scene_review": {
+    "cue": 9.3,
+    "goal": "Show all three readings from directly overhead.",
+    "observation": "The Direct view shows a broad curtain of water and cyan readouts. Darker rock frames the narrower stream in the revised shot, with white numerals against dark panels.",
+    "diagnosis": "The plan assigns a corner to each requested reading and the remaining corner to a waveform. Both versions show flow rate, vertical drop and water pressure. The revised clip also adds maximum values and turbine pressure.",
+    "review": "Both clips meet the same display checks. The readings are generated graphics. The extra gauges in the revised clip were outside the request."
+  }
+}

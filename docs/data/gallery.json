@@ -1,0 +1,233 @@
+{
+  "market": {
+    "title": "Floating market",
+    "duration": 10,
+    "start": 9.4,
+    "goal": "“Rise at the end to reveal the whole market.”",
+    "shots": [
+      [
+        "Water level",
+        0.8
+      ],
+      [
+        "Fruit stalls",
+        3.4
+      ],
+      [
+        "Bridge",
+        6.8
+      ],
+      [
+        "Market reveal",
+        9.4
+      ]
+    ],
+    "caption": "At 9.4 seconds the initial camera is still beneath the arch. The refined camera has cleared the bridge and risen high enough to see both banks and the canal beyond.",
+    "note": "The original request calls for a single shot with two distinct heights. The initial video spends its last seconds passing under the bridge. The refined video clears the arch earlier, leaving time for the camera to rise. These three clips come from the archived APE and LTX 2.5 experiment on request q_traj_005.",
+    "label": "Market reveal",
+    "anchor": "compare",
+    "freeform": "The Free-form video lifts slightly as the arch still frames the canal. At the same moment the refined video has already cleared the bridge and opened up a view of the market."
+  },
+  "sprint": {
+    "title": "Sprint",
+    "duration": 15,
+    "start": 10.5,
+    "goal": "“Show the whole run from the starting line to the finish.”",
+    "shots": [
+      [
+        "Start",
+        1.2
+      ],
+      [
+        "Sprint",
+        6.5
+      ],
+      [
+        "Finish line",
+        10.5
+      ],
+      [
+        "Closing shot",
+        14.5
+      ]
+    ],
+    "caption": "Both the initial and Free-form videos miss the finish. The revised plan reserves 9–12 seconds for the crossing. At 10.5 seconds the runner breaks the tape. The requested freeze frame is still missing.",
+    "note": "The APE prompt already included the finish. The initial video concentrated on the sprint. Vibrics-Refine makes the finish a separate frontal shot, then restores the branded closing shot. Utility scores come from Figure 11 of the paper.",
+    "label": "Finish line",
+    "anchor": "figure-11"
+  },
+  "stage": {
+    "title": "Solo dance",
+    "label": "Solo dance",
+    "anchor": "solo-dance",
+    "duration": 15,
+    "start": 13.1,
+    "goal": "Hold the final pose as the light closes in.",
+    "shots": [
+      [
+        "Curl",
+        0.8
+      ],
+      [
+        "Travel",
+        8.5
+      ],
+      [
+        "Wide light",
+        12.0
+      ],
+      [
+        "Hold",
+        13.1
+      ]
+    ],
+    "caption": "At 13.1 s the dancer in the Direct clip is still turning. The refined dancer holds a full stretch as the light narrows to a circle. Compare the last two markers to see the change.",
+    "note": "The Direct clip stays close to one pool of light and keeps moving into the ending. The revised plan starts in near darkness, opens the stage as the dancer moves and reserves 12–15 s for the final stretch and closing spotlight.",
+    "review": "The extended pose and final hold changed from missed to met. The light visibly narrows, but the judge could not confirm the timing of the contraction. The revised soundtrack misses the low cello requirement."
+  },
+  "flowers": {
+    "title": "Wildflowers",
+    "label": "Wildflowers",
+    "anchor": "wildflowers",
+    "duration": 10,
+    "start": 6.8,
+    "goal": "Pass a bee, then rise above the flowers.",
+    "shots": [
+      [
+        "Stems",
+        0.8
+      ],
+      [
+        "First pass",
+        5.4
+      ],
+      [
+        "Bee",
+        6.8
+      ],
+      [
+        "Rise",
+        9.5
+      ]
+    ],
+    "caption": "The Direct shot passes a small bee at 5.4 s. At 6.8 s the revised shot brings the bee into focus on the flower. Switch on the sound to hear the buzz as the camera passes.",
+    "note": "Both videos include the bee. The revised plan gives it a dedicated 6–8 s close pass before the camera clears the flowers. The clearest difference is the focus and the timing of the sound.",
+    "review": "The Direct clip already passes the bee check. Compare its earlier pass at 5.4 s with the revised close-up at 6.8 s."
+  },
+  "space": {
+    "title": "Into orbit",
+    "label": "Into orbit",
+    "anchor": "into-orbit",
+    "duration": 15,
+    "start": 11.5,
+    "goal": "Show a launch, a satellite and a station in three scenes.",
+    "shots": [
+      [
+        "Liftoff",
+        3.5
+      ],
+      [
+        "Satellite",
+        7.6
+      ],
+      [
+        "Station",
+        11.5
+      ],
+      [
+        "Flyby",
+        13.8
+      ]
+    ],
+    "caption": "At 11.5 s the Direct shot keeps the station at a distance against Earth. In the revised flyby the truss fills the foreground and the panels reach the edges of the frame.",
+    "note": "Both clips follow the requested three-scene sequence. The plan gives each scene five seconds. It specifies an orbital view for the satellite, followed by a tracking shot alongside the station.",
+    "review": "The Direct clip already contains all three scenes. This pair illustrates shot scale and composition."
+  },
+  "ash": {
+    "title": "Ash Walker",
+    "label": "Ash Walker",
+    "anchor": "ash-walker",
+    "duration": 15,
+    "start": 9.1,
+    "goal": "Bring the logo, date and Steam banner together.",
+    "shots": [
+      [
+        "Walk",
+        1.3
+      ],
+      [
+        "Street",
+        6.9
+      ],
+      [
+        "Title",
+        9.1
+      ],
+      [
+        "End card",
+        14.3
+      ]
+    ],
+    "caption": "Both clips spell ASH WALKER correctly. The revised shot brings the walker and the glowing title closer at 9.1 s. The Direct clip holds the complete end card for longer.",
+    "note": "The plan reserves 8–10 s for the hologram, then introduces the walking icon, date and Steam banner. Listen for the chime as the last line appears. The Direct clip shows the complete card for longer.",
+    "review": "Both clips pass the same content checks. The revised clip scores lower on Craft. This pair shows a trade-off between the scale of the title and time to read the end card."
+  },
+  "falls": {
+    "title": "Waterfall",
+    "label": "Waterfall",
+    "anchor": "waterfall",
+    "duration": 10,
+    "start": 9.3,
+    "goal": "Show all three readings from directly overhead.",
+    "shots": [
+      [
+        "Opening",
+        0.5
+      ],
+      [
+        "Angle",
+        3.1
+      ],
+      [
+        "Display",
+        6.2
+      ],
+      [
+        "Readings",
+        9.3
+      ]
+    ],
+    "caption": "Both views show the three requested readings. At 9.3 s the revised display uses larger white numbers against dark panels. It also adds gauges beyond the request.",
+    "note": "The plan assigns a corner to each requested reading and the remaining corner to a waveform. Both versions show flow rate, vertical drop and water pressure. The revised clip also adds maximum values and turbine pressure.",
+    "review": "Both clips meet the same display checks. The readings are generated graphics. The extra gauges in the revised clip were outside the request."
+  },
+  "happywan": {
+    "title": "Floating market",
+    "duration": 10,
+    "start": 9.4,
+    "goal": "“Rise at the end to reveal the whole market.”",
+    "shots": [
+      [
+        "Entry",
+        0.6
+      ],
+      [
+        "Underpass",
+        6.0
+      ],
+      [
+        "Climb",
+        8.4
+      ],
+      [
+        "Wide view",
+        9.4
+      ]
+    ],
+    "caption": "The Direct clip stays low. Vibrics-Refine reserves the last two seconds for the climb. At 9.4 seconds, the view opens up to show rows of boats on both banks. The camera flies over the bridge and misses the requested passage underneath.",
+    "note": "The original request asks for a final rise. Vibrics located the missing motion in the video and scheduled the bridge pass for 6–8 s, leaving the last two seconds for the climb.",
+    "label": "Market flight",
+    "anchor": "happywan",
+    "review": "At 8.4 s the camera flies over the bridge. The judge marked the underpass as met (R011). The low entry was unresolved, so the refined clip has no overall Utility score."
+  }
+}
